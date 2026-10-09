@@ -2,6 +2,8 @@
 
 建筑减碳措施的条件化核算规则与信息准备工具。包含23条规则、逐项数据盘点、方案比较状态判定，以及CCER—06—001—V01的九项技术措施信息路径。
 
+项目仓库：https://github.com/popersonerkigi-creator/carbon-evidence-pathway
+
 ## 本地运行
 
 Python 3.10或更高版本，无第三方运行依赖。
@@ -62,4 +64,4 @@ python examples/wall-insulation-codex/replay-codex.py
 
 代码采用MIT许可证，见 `LICENSE`。作者整理的规则与映射数据按 `DATA-LICENSE-codex.md` 使用。标准条文、论文原文和方法学文件的版权不因本仓库改变。
 
-论文正式标题、作者、DOI、仓库URL和归档DOI尚待作者定稿后补充，请勿使用临时标题或虚构DOI引用。发布前清单见 `docs/RELEASE-CHECKLIST-codex.md`。
+论文正式标题、作者、DOI和归档DOI尚待作者定稿后补充，请勿使用临时标题或虚构DOI引用。发布清单见 `docs/RELEASE-CHECKLIST-codex.md`。

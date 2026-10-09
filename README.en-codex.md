@@ -2,6 +2,8 @@
 
 A local research tool for task-conditioned building-carbon accounting requirements and evidence preparation. The current release contains 23 accounting rules, 15 standard-reference content categories, and 29 distinct information types associated with nine measures in CCER—06—001—V01.
 
+Repository: https://github.com/popersonerkigi-creator/carbon-evidence-pathway
+
 ## Run
 
 Python 3.10+; no third-party Python dependencies.
@@ -30,4 +32,4 @@ The release also includes a [synthetic wall-insulation example](examples/wall-in
 python examples/wall-insulation-codex/replay-codex.py
 ```
 
-Code is MIT-licensed. Lucide is vendored with its license. The release includes only manuscript results and the operating tool, not screening, extraction, merging or adjudication process data. Results configuration licensing is described separately in `DATA-LICENSE-codex.md`; no independent redistribution license has yet been assigned. Copyrighted PDFs and individual questionnaire responses are excluded. The final article citation and repository/archival identifiers must be supplied by the authors before public release.
+Code is MIT-licensed. Lucide is vendored with its license. The release includes only manuscript results and the operating tool, not screening, extraction, merging or adjudication process data. Results configuration licensing is described separately in `DATA-LICENSE-codex.md`; no independent redistribution license has yet been assigned. Copyrighted PDFs and individual questionnaire responses are excluded. The final article citation and archival identifier can be added when available.

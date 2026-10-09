@@ -14,4 +14,4 @@
 
 上述测试验证软件执行和发布范围，不是对研究结论的独立科学复核。工具按用户录入的适用性与资料状态生成要求，不自动审核证明材料，不计算LCA或CCER减排量。
 
-本地预览通过后仍需由作者补齐正式论文引用和仓库地址。当前未创建或推送GitHub仓库。
+正式论文引用可在作者定稿后补齐。项目仓库：https://github.com/popersonerkigi-creator/carbon-evidence-pathway
