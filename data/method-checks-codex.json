@@ -1,0 +1,114 @@
+{
+  "comparison_checks": [
+    {
+      "id": "functional_equivalence",
+      "label": "Equivalent function or service",
+      "help": "The alternatives deliver an equivalent level of building service."
+    },
+    {
+      "id": "reference_period",
+      "label": "Compatible reference period",
+      "help": "The study periods and replacement timing are aligned or explicitly reconciled."
+    },
+    {
+      "id": "system_boundary",
+      "label": "Compatible system boundary",
+      "help": "Activities affected by each alternative are included under consistent rules."
+    },
+    {
+      "id": "calculation_method",
+      "label": "Compatible calculation method",
+      "help": "Factors, allocation and time treatment are compatible."
+    }
+  ],
+  "methods": [
+    {
+      "id": "none",
+      "title": "Life-cycle comparison only",
+      "version": "Manuscript rules 2026-10-07",
+      "scope": "Generates comparison requirements without checking a crediting methodology.",
+      "checks": []
+    },
+    {
+      "id": "CCER-06-001-V01",
+      "title": "National CCER methodology for existing public buildings",
+      "version": "CCER-06-001-V01, December 2025",
+      "scope": "Envelope and HVAC energy-efficiency projects in existing public buildings.",
+      "checks": [
+        {
+          "id": "ccer_2a",
+          "clause": "2a",
+          "label": "Building function is consistent between the baseline and crediting periods",
+          "label_zh": "基准期和计入期使用功能一致"
+        },
+        {
+          "id": "ccer_2b",
+          "clause": "2b",
+          "label": "The building was used for at least 160 hours in every baseline month",
+          "label_zh": "基准期各月使用不少于160小时"
+        },
+        {
+          "id": "ccer_2c",
+          "clause": "2c",
+          "label": "The pre-retrofit design complies with the specified energy-efficiency standard",
+          "label_zh": "改造前节能设计符合指定标准"
+        },
+        {
+          "id": "ccer_2d",
+          "clause": "2d",
+          "label": "At least one Appendix A measure meets the required proportion and performance",
+          "label_zh": "至少一项附录A措施及比例、性能达标"
+        },
+        {
+          "id": "ccer_2e",
+          "clause": "2e",
+          "label": "The project excludes the three HVAC-system types listed by the methodology",
+          "label_zh": "不含条款列出的三类暖通系统"
+        },
+        {
+          "id": "ccer_2f",
+          "clause": "2f",
+          "label": "Energy is continuously metered and recorded at the required frequency",
+          "label_zh": "连续计量并定期记录"
+        },
+        {
+          "id": "ccer_2g",
+          "clause": "2g",
+          "label": "Baseline-period and post-retrofit platform connection requirements are met",
+          "label_zh": "满足改造前基准期及改造后联网要求"
+        },
+        {
+          "id": "ccer_2h",
+          "clause": "2h",
+          "label": "Building and HVAC ownership or valid authorisation is demonstrated",
+          "label_zh": "产权、暖通所有权或有效授权"
+        },
+        {
+          "id": "ccer_2i",
+          "clause": "2i",
+          "label": "The project is not managed under a pilot carbon market",
+          "label_zh": "未纳入试点碳市场管理"
+        },
+        {
+          "id": "ccer_2j",
+          "clause": "2j",
+          "label": "The project complies with applicable laws, standards and sector policies",
+          "label_zh": "符合法律、标准与行业政策"
+        }
+      ]
+    }
+  ],
+  "status_legend": {
+    "comparison": {
+      "eligible_for_comparison": "Eligible for comparison",
+      "additional_information_required": "Additional information required",
+      "not_directly_comparable": "Not directly comparable"
+    },
+    "application": {
+      "not_assessed": "Not assessed",
+      "not_applicable_to_methodology": "Not applicable to the selected methodology",
+      "evidence_incomplete": "Evidence incomplete",
+      "proceed_to_documentation": "Proceed to documentation; validation still required"
+    }
+  }
+}

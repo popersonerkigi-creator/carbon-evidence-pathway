@@ -1,0 +1,163 @@
+[
+  {
+    "id": "office_initial",
+    "title": "办公案例第一轮信息盘点",
+    "description": "论文第一轮的12项适用、9项不适用、2项待确认。数据字段默认待核实，不复刻旧版整条因素证据状态。",
+    "project": {
+      "name": "Office-building worked example",
+      "location": "Chongqing, China",
+      "building_type": "Existing office building",
+      "intervention": "LED replacement and variable-frequency pump control",
+      "functional_service": "同等照明与冷热服务",
+      "reference_period": "15年",
+      "system_boundary": "新增投入、运行变化、替换及适用末端活动",
+      "calculation_method": "生命周期比较；两项措施独立实施",
+      "climate_context": "重庆，同一气候条件",
+      "energy_context": "同一主分析因子；分能源载体"
+    },
+    "methodology": "CCER-06-001-V01",
+    "comparison": {
+      "functional_equivalence": "yes",
+      "reference_period": "unconfirmed",
+      "system_boundary": "unconfirmed",
+      "calculation_method": "unconfirmed"
+    },
+    "factors": [
+      {
+        "code": "F01",
+        "state": "not_applicable",
+        "note": ""
+      },
+      {
+        "code": "F02",
+        "state": "not_applicable",
+        "note": ""
+      },
+      {
+        "code": "F03",
+        "state": "not_applicable",
+        "note": ""
+      },
+      {
+        "code": "F04",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F05",
+        "state": "unconfirmed",
+        "note": ""
+      },
+      {
+        "code": "F06",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F07",
+        "state": "not_applicable",
+        "note": ""
+      },
+      {
+        "code": "F08",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F09",
+        "state": "unconfirmed",
+        "note": ""
+      },
+      {
+        "code": "F10",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F11",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F12",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F13",
+        "state": "not_applicable",
+        "note": ""
+      },
+      {
+        "code": "F14",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F15",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F16",
+        "state": "not_applicable",
+        "note": ""
+      },
+      {
+        "code": "F17",
+        "state": "not_applicable",
+        "note": ""
+      },
+      {
+        "code": "F18",
+        "state": "not_applicable",
+        "note": ""
+      },
+      {
+        "code": "F19",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F20",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F21",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F22",
+        "state": "applicable",
+        "note": ""
+      },
+      {
+        "code": "F23",
+        "state": "not_applicable",
+        "note": ""
+      }
+    ],
+    "method_answers": {
+      "ccer_2a": "unconfirmed",
+      "ccer_2b": "unconfirmed",
+      "ccer_2c": "unconfirmed",
+      "ccer_2d": "no",
+      "ccer_2e": "unconfirmed",
+      "ccer_2f": "unconfirmed",
+      "ccer_2g": "unconfirmed",
+      "ccer_2h": "unconfirmed",
+      "ccer_2i": "unconfirmed",
+      "ccer_2j": "unconfirmed"
+    },
+    "data_evidence": {},
+    "measure_ids": [],
+    "measure_scope": "outside_appendix_a",
+    "activities": {
+      "demolition": "unconfirmed",
+      "waste": "unconfirmed",
+      "reuse": "unconfirmed"
+    }
+  }
+]

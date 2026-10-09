@@ -1,0 +1,2193 @@
+{
+  "engine_version": "1.0.0-rc1",
+  "input": {
+    "factors": [
+      {
+        "code": "F01",
+        "state": "applicable",
+        "note": "模拟判断：新增岩棉、锚固件和饰面材料，需核算新增投入。"
+      },
+      {
+        "code": "F04",
+        "state": "applicable",
+        "note": "模拟判断：增加保温安装工序及现场能耗。"
+      },
+      {
+        "code": "F05",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F06",
+        "state": "applicable",
+        "note": "模拟判断：新增材料需运抵现场。"
+      },
+      {
+        "code": "F07",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F08",
+        "state": "applicable",
+        "note": "模拟判断：安装边角料与寿命末期材料需记录处理路径。"
+      },
+      {
+        "code": "F09",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F02",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F03",
+        "state": "applicable",
+        "note": "模拟判断：新增80 mm外墙保温，改变传热性能。"
+      },
+      {
+        "code": "F10",
+        "state": "applicable",
+        "note": "模拟判断：相同供能和因子作为共同条件。"
+      },
+      {
+        "code": "F11",
+        "state": "applicable",
+        "note": "模拟判断：保温改变冷热负荷和运行用能。"
+      },
+      {
+        "code": "F12",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F13",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F14",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F15",
+        "state": "applicable",
+        "note": "模拟判断：相同占用时程和温度设定作为共同条件。"
+      },
+      {
+        "code": "F16",
+        "state": "applicable",
+        "note": "模拟判断：相同人数与密度作为服务比较条件。"
+      },
+      {
+        "code": "F17",
+        "state": "applicable",
+        "note": "模拟判断：5000 m²作为共同面积口径。"
+      },
+      {
+        "code": "F18",
+        "state": "applicable",
+        "note": "模拟判断：同一办公用途作为共同条件。"
+      },
+      {
+        "code": "F21",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F19",
+        "state": "applicable",
+        "note": "模拟判断：既有建筑竣工年份与现状作为基线信息。"
+      },
+      {
+        "code": "F20",
+        "state": "applicable",
+        "note": "模拟判断：20年参考期需核实新增系统寿命与替换。"
+      },
+      {
+        "code": "F22",
+        "state": "applicable",
+        "note": "模拟判断：同一气象年作为运行比较条件。"
+      },
+      {
+        "code": "F23",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      }
+    ],
+    "comparison": {
+      "functional_equivalence": "yes",
+      "reference_period": "yes",
+      "system_boundary": "yes",
+      "calculation_method": "yes"
+    },
+    "data_evidence": {},
+    "methodology": "none",
+    "method_answers": {},
+    "measure_ids": [
+      1
+    ],
+    "measure_scope": "appendix_a",
+    "activities": {
+      "demolition": "no",
+      "waste": "yes",
+      "reuse": "no"
+    },
+    "project": {
+      "building_type": "办公建筑，建筑面积5000 m²（模拟）",
+      "calculation_method": "统一生命周期模块、单位和排放因子情景；示例数据仅供工具测试",
+      "climate_context": "同一重庆典型气象年",
+      "energy_context": "两方案采用相同电网供电和供热条件",
+      "functional_service": "相同办公面积、占用人数、工作时程和室内温度要求",
+      "intervention": "方案A维持既有外墙；方案B新增80 mm岩棉保温，面积2000 m²，保留既有墙体，不更换暖通设备。全部数值为功能测试假设。",
+      "location": "重庆（模拟）",
+      "name": "模拟案例：既有办公楼外墙保温改造（非真实项目）",
+      "reference_period": "20年；两方案统一采用20年",
+      "system_boundary": "覆盖新增材料生产、运输、安装、运行变化、维修替换及寿命末期；模块D单列"
+    }
+  },
+  "data_hashes": {
+    "ccer-information-codex.json": "10a5c2b9f282e0d8f6aad4a93f9b952ebc316ab0de81597b81cd8b8c28b26b4b",
+    "ccer-measures-codex.json": "9309493e35a7c6ad670f13b571bcaedfc3995ec74fd15baeab7056dbcfb5ecbe",
+    "data-provenance-codex.json": "85cde534fd3ec0bd45bf897b537717f8dee0e46462e9d9e0e18ed5ceba60652e",
+    "method-checks-codex.json": "ef0661df6a4008e540e0d68fa4d1810ddd455de37cc301293bbf31f93186ba85",
+    "presets-codex.json": "9bf07370aa582ba67c0990e7b8e9a34f1522a2ea4c974f8321d6ead49197ede2",
+    "rules-current-codex.json": "bca6a041dfc85770abd0fc29f42820a8da968d3d2af5f13b559ec71431c72d37",
+    "standard-coverage-codex.json": "1abb79cffb682e57359bec31ce5957df30fa770231815ee9837103f2bd05d73f"
+  },
+  "comparison": {
+    "status": "additional_information_required",
+    "reasons": [
+      "49项必要信息缺失或待核实。"
+    ],
+    "checks": {
+      "functional_equivalence": "yes",
+      "reference_period": "yes",
+      "system_boundary": "yes",
+      "calculation_method": "yes"
+    }
+  },
+  "application": {
+    "status": "not_assessed",
+    "reasons": [
+      "未选择CCER预筛。"
+    ],
+    "checks": []
+  },
+  "data_requests": [
+    {
+      "id": "D6c6ed0f30a5e",
+      "label": "工程量",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D5e06aec29c39",
+      "label": "产品或区域因子",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D3b1ef565e609",
+      "label": "性能",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D9f548928e259",
+      "label": "供应地和运输信息",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Db92c9313fbcb",
+      "label": "工序数量",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dd3fd4d2a772a",
+      "label": "设备时长",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D6cae3fe5b4c7",
+      "label": "负荷",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D319d0e9cff1a",
+      "label": "燃料电力及损耗",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D55847d2e5bed",
+      "label": "质量",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D044485a52ac0",
+      "label": "里程",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D3c01ce0ef72f",
+      "label": "车型",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D0b63417f1c40",
+      "label": "装载与返空",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D063ac4f38777",
+      "label": "运输因子",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D802d976e8e81",
+      "label": "废物种类与质量",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "De5920de69054",
+      "label": "处理率",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dbf85d1042cac",
+      "label": "能耗",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D96d8eb70e0f3",
+      "label": "运距",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D120195be4721",
+      "label": "构造工程量",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D8c2113277574",
+      "label": "产品因子",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D015e305d08fa",
+      "label": "热工参数",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "De4a434388eaa",
+      "label": "能耗模型",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dab90d50f8b33",
+      "label": "寿命及电网情景",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Db42fcb00366b",
+      "label": "分载体能耗",
+      "rules": [
+        "F10"
+      ],
+      "supported_judgements": [
+        "分能源载体运行碳，情景累计运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：能源供应方：能源来源及因子；运维方：分载体消耗；设计方：供能方案"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Da586f1994377",
+      "label": "对应地区及年份排放因子",
+      "rules": [
+        "F10"
+      ],
+      "supported_judgements": [
+        "分能源载体运行碳，情景累计运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：能源供应方：能源来源及因子；运维方：分载体消耗；设计方：供能方案"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dfa766856e2c4",
+      "label": "分项能耗",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Db1b7484b7d04",
+      "label": "计量边界",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D4c881d0d3e7d",
+      "label": "服务量及排放因子",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dfd46bdb72df8",
+      "label": "实际占用时程",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D711b596d3336",
+      "label": "控制设定",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D88225fdd4606",
+      "label": "负荷或能耗记录",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D770bd60c8b1a",
+      "label": "实际人数",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D41115c3456bd",
+      "label": "占用密度",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Df7d8e23ceeca",
+      "label": "时程和服务量",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dae1c4a858159",
+      "label": "建筑面积",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D84ba274125d1",
+      "label": "使用面积",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D9ee22e118d06",
+      "label": "服务量及相关工程量",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D05b36669c4ad",
+      "label": "用途",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D36992b9d65cf",
+      "label": "服务水平",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Daab93550636f",
+      "label": "构造配置和使用时程",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Df9e81537e38d",
+      "label": "建成年份",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D9fb8572e3f9e",
+      "label": "既有构造",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D9d12f275f853",
+      "label": "维护与性能记录",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D69f706e7b376",
+      "label": "研究期",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D65309d342602",
+      "label": "剩余寿命",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D0dc6afd3cc02",
+      "label": "替换周期",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D091533cabac9",
+      "label": "维修量及排放",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D31ffdfcc20e6",
+      "label": "气象文件",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "De8d16960b0d1",
+      "label": "情景年份",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Ddf39b8354c50",
+      "label": "建筑负荷与控制设定",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    }
+  ],
+  "missing_information": [
+    {
+      "id": "D6c6ed0f30a5e",
+      "label": "工程量",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D5e06aec29c39",
+      "label": "产品或区域因子",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D3b1ef565e609",
+      "label": "性能",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D9f548928e259",
+      "label": "供应地和运输信息",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Db92c9313fbcb",
+      "label": "工序数量",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dd3fd4d2a772a",
+      "label": "设备时长",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D6cae3fe5b4c7",
+      "label": "负荷",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D319d0e9cff1a",
+      "label": "燃料电力及损耗",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D55847d2e5bed",
+      "label": "质量",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D044485a52ac0",
+      "label": "里程",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D3c01ce0ef72f",
+      "label": "车型",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D0b63417f1c40",
+      "label": "装载与返空",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D063ac4f38777",
+      "label": "运输因子",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D802d976e8e81",
+      "label": "废物种类与质量",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "De5920de69054",
+      "label": "处理率",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dbf85d1042cac",
+      "label": "能耗",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D96d8eb70e0f3",
+      "label": "运距",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D120195be4721",
+      "label": "构造工程量",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D8c2113277574",
+      "label": "产品因子",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D015e305d08fa",
+      "label": "热工参数",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "De4a434388eaa",
+      "label": "能耗模型",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dab90d50f8b33",
+      "label": "寿命及电网情景",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Db42fcb00366b",
+      "label": "分载体能耗",
+      "rules": [
+        "F10"
+      ],
+      "supported_judgements": [
+        "分能源载体运行碳，情景累计运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：能源供应方：能源来源及因子；运维方：分载体消耗；设计方：供能方案"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Da586f1994377",
+      "label": "对应地区及年份排放因子",
+      "rules": [
+        "F10"
+      ],
+      "supported_judgements": [
+        "分能源载体运行碳，情景累计运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：能源供应方：能源来源及因子；运维方：分载体消耗；设计方：供能方案"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dfa766856e2c4",
+      "label": "分项能耗",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Db1b7484b7d04",
+      "label": "计量边界",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D4c881d0d3e7d",
+      "label": "服务量及排放因子",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dfd46bdb72df8",
+      "label": "实际占用时程",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D711b596d3336",
+      "label": "控制设定",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D88225fdd4606",
+      "label": "负荷或能耗记录",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D770bd60c8b1a",
+      "label": "实际人数",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D41115c3456bd",
+      "label": "占用密度",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Df7d8e23ceeca",
+      "label": "时程和服务量",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Dae1c4a858159",
+      "label": "建筑面积",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D84ba274125d1",
+      "label": "使用面积",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D9ee22e118d06",
+      "label": "服务量及相关工程量",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D05b36669c4ad",
+      "label": "用途",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D36992b9d65cf",
+      "label": "服务水平",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Daab93550636f",
+      "label": "构造配置和使用时程",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Df9e81537e38d",
+      "label": "建成年份",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D9fb8572e3f9e",
+      "label": "既有构造",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D9d12f275f853",
+      "label": "维护与性能记录",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D69f706e7b376",
+      "label": "研究期",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D65309d342602",
+      "label": "剩余寿命",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D0dc6afd3cc02",
+      "label": "替换周期",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D091533cabac9",
+      "label": "维修量及排放",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "D31ffdfcc20e6",
+      "label": "气象文件",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "De8d16960b0d1",
+      "label": "情景年份",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "Ddf39b8354c50",
+      "label": "建筑负荷与控制设定",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "unconfirmed",
+      "source": "",
+      "note": ""
+    }
+  ],
+  "requirements": {
+    "joint_results": [
+      "产品或构件物化碳，供应运输碳，适用时追加后续碳",
+      "分工序施工碳，工厂与现场转移量，相关运输碳",
+      "分运输活动碳，受供应选择影响的相关物化碳",
+      "运输，加工，处置碳，回收收益另列",
+      "新增围护物化碳，运行碳，寿命内替换碳",
+      "分能源载体运行碳，情景累计运行碳",
+      "运行碳总量，按明确服务量计算的运行碳强度",
+      "服务需求下的运行碳，相对基线的碳差额",
+      "运行碳总量，人均或服务量归一化碳",
+      "建筑碳总量，按一致面积定义的碳强度",
+      "类型对应的碳总量及服务归一化结果",
+      "年代分组的碳结果，改造相关新增与运行碳",
+      "参考期内累计碳，维修替换碳",
+      "气候条件下的运行碳及差额"
+    ],
+    "conditions": [
+      "同等承载或其他功能，一致数量单位和产品因子边界",
+      "同一完成工程量，工厂与现场覆盖一致",
+      "相同交付数量及核算段，分别记录运距，装载率和返空，计算方法一致",
+      "处理边界，分配方法和收益归属一致",
+      "同等室内服务，气候与参考期相容，供能差异区分背景与决策变量",
+      "地区，年份，因子边界一致，区分电气化与电网脱碳",
+      "相同服务范围，计量期间，气象或校正办法",
+      "同等可接受舒适水平，同一气象与观测期间",
+      "区分人口背景与建筑实际占用，服务水平和时长明确",
+      "面积定义与服务功能一致，总量和强度并列",
+      "功能差异不得隐藏在同一面积强度中",
+      "年代为背景或约束，不直接解释为减碳动作",
+      "参考研究期与构件寿命分开，替换次数按一致方法分别计算",
+      "比较技术效应时统一气候，比较气候效应时显式保留差异"
+    ]
+  },
+  "rules": [
+    {
+      "code": "F01",
+      "name": "建材选择与用量",
+      "group": "材料与施工",
+      "trigger": "改变材料品种、配比、用量或供应来源",
+      "joint_results": "产品或构件物化碳，供应运输碳，适用时追加后续碳",
+      "conditions": "同等承载或其他功能，一致数量单位和产品因子边界",
+      "data": "工程量，产品或区域因子，性能，供应地和运输信息",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录",
+      "requirements": [
+        {
+          "id": "D6c6ed0f30a5e",
+          "label": "工程量"
+        },
+        {
+          "id": "D5e06aec29c39",
+          "label": "产品或区域因子"
+        },
+        {
+          "id": "D3b1ef565e609",
+          "label": "性能"
+        },
+        {
+          "id": "D9f548928e259",
+          "label": "供应地和运输信息"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：新增岩棉、锚固件和饰面材料，需核算新增投入。"
+    },
+    {
+      "code": "F04",
+      "name": "施工工艺与能耗",
+      "group": "材料与施工",
+      "trigger": "改变现场工艺、装配方式或施工设备安排",
+      "joint_results": "分工序施工碳，工厂与现场转移量，相关运输碳",
+      "conditions": "同一完成工程量，工厂与现场覆盖一致",
+      "data": "工序数量，设备时长，负荷，燃料电力及损耗",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输",
+      "requirements": [
+        {
+          "id": "Db92c9313fbcb",
+          "label": "工序数量"
+        },
+        {
+          "id": "Dd3fd4d2a772a",
+          "label": "设备时长"
+        },
+        {
+          "id": "D6cae3fe5b4c7",
+          "label": "负荷"
+        },
+        {
+          "id": "D319d0e9cff1a",
+          "label": "燃料电力及损耗"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：增加保温安装工序及现场能耗。"
+    },
+    {
+      "code": "F06",
+      "name": "运输方式及运输距离",
+      "group": "材料与施工",
+      "trigger": "改变供应地、运输方式或物流安排",
+      "joint_results": "分运输活动碳，受供应选择影响的相关物化碳",
+      "conditions": "相同交付数量及核算段，分别记录运距，装载率和返空，计算方法一致",
+      "data": "质量，里程，车型，装载与返空，运输因子",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验",
+      "requirements": [
+        {
+          "id": "D55847d2e5bed",
+          "label": "质量"
+        },
+        {
+          "id": "D044485a52ac0",
+          "label": "里程"
+        },
+        {
+          "id": "D3c01ce0ef72f",
+          "label": "车型"
+        },
+        {
+          "id": "D0b63417f1c40",
+          "label": "装载与返空"
+        },
+        {
+          "id": "D063ac4f38777",
+          "label": "运输因子"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：新增材料需运抵现场。"
+    },
+    {
+      "code": "F08",
+      "name": "废弃物处理",
+      "group": "材料与施工",
+      "trigger": "改变废物处理路径或处理率",
+      "joint_results": "运输，加工，处置碳，回收收益另列",
+      "conditions": "处理边界，分配方法和收益归属一致",
+      "data": "废物种类与质量，处理率，能耗，运距",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据",
+      "requirements": [
+        {
+          "id": "D802d976e8e81",
+          "label": "废物种类与质量"
+        },
+        {
+          "id": "De5920de69054",
+          "label": "处理率"
+        },
+        {
+          "id": "Dbf85d1042cac",
+          "label": "能耗"
+        },
+        {
+          "id": "D96d8eb70e0f3",
+          "label": "运距"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：安装边角料与寿命末期材料需记录处理路径。"
+    },
+    {
+      "code": "F03",
+      "name": "围护结构",
+      "group": "设计与结构",
+      "trigger": "改变围护材料、厚度、开口或气密性",
+      "joint_results": "新增围护物化碳，运行碳，寿命内替换碳",
+      "conditions": "同等室内服务，气候与参考期相容，供能差异区分背景与决策变量",
+      "data": "构造工程量，产品因子，热工参数，能耗模型，寿命及电网情景",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据",
+      "requirements": [
+        {
+          "id": "D120195be4721",
+          "label": "构造工程量"
+        },
+        {
+          "id": "D8c2113277574",
+          "label": "产品因子"
+        },
+        {
+          "id": "D015e305d08fa",
+          "label": "热工参数"
+        },
+        {
+          "id": "De4a434388eaa",
+          "label": "能耗模型"
+        },
+        {
+          "id": "Dab90d50f8b33",
+          "label": "寿命及电网情景"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：新增80 mm外墙保温，改变传热性能。"
+    },
+    {
+      "code": "F10",
+      "name": "能源结构",
+      "group": "运营与能源",
+      "trigger": "改变燃料、电气化比例或供能来源",
+      "joint_results": "分能源载体运行碳，情景累计运行碳",
+      "conditions": "地区，年份，因子边界一致，区分电气化与电网脱碳",
+      "data": "分载体能耗，对应地区及年份排放因子",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：能源供应方：能源来源及因子；运维方：分载体消耗；设计方：供能方案",
+      "requirements": [
+        {
+          "id": "Db42fcb00366b",
+          "label": "分载体能耗"
+        },
+        {
+          "id": "Da586f1994377",
+          "label": "对应地区及年份排放因子"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：相同供能和因子作为共同条件。"
+    },
+    {
+      "code": "F11",
+      "name": "运行能源消耗",
+      "group": "运营与能源",
+      "trigger": "比较建筑运行需求或能耗变化",
+      "joint_results": "运行碳总量，按明确服务量计算的运行碳强度",
+      "conditions": "相同服务范围，计量期间，气象或校正办法",
+      "data": "分项能耗，计量边界，服务量及排放因子",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量",
+      "requirements": [
+        {
+          "id": "Dfa766856e2c4",
+          "label": "分项能耗"
+        },
+        {
+          "id": "Db1b7484b7d04",
+          "label": "计量边界"
+        },
+        {
+          "id": "D4c881d0d3e7d",
+          "label": "服务量及排放因子"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：保温改变冷热负荷和运行用能。"
+    },
+    {
+      "code": "F15",
+      "name": "使用行为与时间",
+      "group": "使用与信息",
+      "trigger": "改变占用时程、设定温度或启停策略",
+      "joint_results": "服务需求下的运行碳，相对基线的碳差额",
+      "conditions": "同等可接受舒适水平，同一气象与观测期间",
+      "data": "实际占用时程，控制设定，负荷或能耗记录",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件",
+      "requirements": [
+        {
+          "id": "Dfd46bdb72df8",
+          "label": "实际占用时程"
+        },
+        {
+          "id": "D711b596d3336",
+          "label": "控制设定"
+        },
+        {
+          "id": "D88225fdd4606",
+          "label": "负荷或能耗记录"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：相同占用时程和温度设定作为共同条件。"
+    },
+    {
+      "code": "F16",
+      "name": "使用人数与占用强度",
+      "group": "使用与信息",
+      "trigger": "改变使用人数、占用密度或服务承载",
+      "joint_results": "运行碳总量，人均或服务量归一化碳",
+      "conditions": "区分人口背景与建筑实际占用，服务水平和时长明确",
+      "data": "实际人数，占用密度，时程和服务量",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量",
+      "requirements": [
+        {
+          "id": "D770bd60c8b1a",
+          "label": "实际人数"
+        },
+        {
+          "id": "D41115c3456bd",
+          "label": "占用密度"
+        },
+        {
+          "id": "Df7d8e23ceeca",
+          "label": "时程和服务量"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：相同人数与密度作为服务比较条件。"
+    },
+    {
+      "code": "F17",
+      "name": "建筑面积",
+      "group": "使用与信息",
+      "trigger": "改变建筑规模、有效空间或归一化面积",
+      "joint_results": "建筑碳总量，按一致面积定义的碳强度",
+      "conditions": "面积定义与服务功能一致，总量和强度并列",
+      "data": "建筑面积，使用面积，服务量及相关工程量",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量",
+      "requirements": [
+        {
+          "id": "Dae1c4a858159",
+          "label": "建筑面积"
+        },
+        {
+          "id": "D84ba274125d1",
+          "label": "使用面积"
+        },
+        {
+          "id": "D9ee22e118d06",
+          "label": "服务量及相关工程量"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：5000 m²作为共同面积口径。"
+    },
+    {
+      "code": "F18",
+      "name": "建筑类型",
+      "group": "使用与信息",
+      "trigger": "比较不同用途或建筑原型",
+      "joint_results": "类型对应的碳总量及服务归一化结果",
+      "conditions": "功能差异不得隐藏在同一面积强度中",
+      "data": "用途，服务水平，构造配置和使用时程",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程",
+      "requirements": [
+        {
+          "id": "D05b36669c4ad",
+          "label": "用途"
+        },
+        {
+          "id": "D36992b9d65cf",
+          "label": "服务水平"
+        },
+        {
+          "id": "Daab93550636f",
+          "label": "构造配置和使用时程"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：同一办公用途作为共同条件。"
+    },
+    {
+      "code": "F19",
+      "name": "建造年代",
+      "group": "环境与时间背景",
+      "trigger": "以建成年代区分既有建筑状态或改造路径",
+      "joint_results": "年代分组的碳结果，改造相关新增与运行碳",
+      "conditions": "年代为背景或约束，不直接解释为减碳动作",
+      "data": "建成年份，既有构造，维护与性能记录",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录",
+      "requirements": [
+        {
+          "id": "Df9e81537e38d",
+          "label": "建成年份"
+        },
+        {
+          "id": "D9fb8572e3f9e",
+          "label": "既有构造"
+        },
+        {
+          "id": "D9d12f275f853",
+          "label": "维护与性能记录"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：既有建筑竣工年份与现状作为基线信息。"
+    },
+    {
+      "code": "F20",
+      "name": "建筑及构件寿命",
+      "group": "环境与时间背景",
+      "trigger": "需要评价参考期内的累计结果，或措施涉及既有剩余寿命、新增部件寿命及替换",
+      "joint_results": "参考期内累计碳，维修替换碳",
+      "conditions": "参考研究期与构件寿命分开，替换次数按一致方法分别计算",
+      "data": "研究期，剩余寿命，替换周期，维修量及排放",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录",
+      "requirements": [
+        {
+          "id": "D69f706e7b376",
+          "label": "研究期"
+        },
+        {
+          "id": "D65309d342602",
+          "label": "剩余寿命"
+        },
+        {
+          "id": "D0dc6afd3cc02",
+          "label": "替换周期"
+        },
+        {
+          "id": "D091533cabac9",
+          "label": "维修量及排放"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：20年参考期需核实新增系统寿命与替换。"
+    },
+    {
+      "code": "F22",
+      "name": "气候条件",
+      "group": "环境与时间背景",
+      "trigger": "气候影响受评价的运行负荷，或开展跨气候、未来气候情景比较",
+      "joint_results": "气候条件下的运行碳及差额",
+      "conditions": "比较技术效应时统一气候，比较气候效应时显式保留差异",
+      "data": "气象文件，情景年份，建筑负荷与控制设定",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗",
+      "requirements": [
+        {
+          "id": "D31ffdfcc20e6",
+          "label": "气象文件"
+        },
+        {
+          "id": "De8d16960b0d1",
+          "label": "情景年份"
+        },
+        {
+          "id": "Ddf39b8354c50",
+          "label": "建筑负荷与控制设定"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：同一气象年作为运行比较条件。"
+    }
+  ],
+  "ccer_routing": {
+    "items": [],
+    "core_count": 0,
+    "conditional_count": 0,
+    "route_counts": {}
+  },
+  "summary": {
+    "screened": 23,
+    "applicable": 14,
+    "pending": 0,
+    "data_items": 49,
+    "missing": 49
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "activities": {
+    "demolition": "no",
+    "reuse": "no",
+    "waste": "yes"
+  },
+  "comparison": {
+    "calculation_method": "yes",
+    "functional_equivalence": "yes",
+    "reference_period": "yes",
+    "system_boundary": "yes"
+  },
+  "data_evidence": {
+    "D015e305d08fa": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟热工计算：既有U=1.50、改造U=0.40 W/(m²·K)，含热桥假设。",
+      "state": "available"
+    },
+    "D044485a52ac0": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟运输台账：供应地到现场100 km。",
+      "state": "available"
+    },
+    "D05b36669c4ad": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟用途证明：同一办公建筑。",
+      "state": "available"
+    },
+    "D063ac4f38777": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟运输因子文件S-TR-01：按t·km，车型和年份匹配。",
+      "state": "available"
+    },
+    "D091533cabac9": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟维护计划：第10年局部维修5%，对应材料与施工投入已列明。",
+      "state": "available"
+    },
+    "D0b63417f1c40": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟物流记录：装载率80%，返空分配按同一方法处理。",
+      "state": "available"
+    },
+    "D0dc6afd3cc02": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟保温系统声明：30年；20年内不整套替换，维修单列。",
+      "state": "available"
+    },
+    "D120195be4721": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟设计图：外墙2000 m²、80 mm岩棉及配套辅材，A维持现状。",
+      "state": "available"
+    },
+    "D319d0e9cff1a": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟施工清单：用电1000 kWh，材料损耗率3%，计入投入与废物流。",
+      "state": "available"
+    },
+    "D31ffdfcc20e6": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟气象文件S-WEATHER-01：同一重庆典型气象年。",
+      "state": "available"
+    },
+    "D36992b9d65cf": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟室内服务任务书：相同人数、温度、通风及办公时程。",
+      "state": "available"
+    },
+    "D3b1ef565e609": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟产品性能表：导热系数0.040 W/(m·K)，防火与耐久满足设计假设。",
+      "state": "available"
+    },
+    "D3c01ce0ef72f": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟运输合同：柴油货车，车型及额定载重已列明。",
+      "state": "available"
+    },
+    "D41115c3456bd": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟密度：250人/5000 m²，0.05人/m²。",
+      "state": "available"
+    },
+    "D4c881d0d3e7d": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟服务表：同一人数、时程和5000 m²面积，统一因子情景。",
+      "state": "available"
+    },
+    "D55847d2e5bed": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟供货清单：主材及辅材合计20 t，包含采购损耗。",
+      "state": "available"
+    },
+    "D5e06aec29c39": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟产品因子文件S-EPD-01：覆盖岩棉、胶粘剂、锚栓和饰面，单位及边界一致。",
+      "state": "available"
+    },
+    "D65309d342602": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟寿命计划：主体剩余寿命不少于20年。",
+      "state": "available"
+    },
+    "D69f706e7b376": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟业主任务书：20年。",
+      "state": "available"
+    },
+    "D6c6ed0f30a5e": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟工程量表：保温2000 m²，80 mm厚，岩棉160 m³；辅材另列。",
+      "state": "available"
+    },
+    "D6cae3fe5b4c7": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟设备记录：额定功率和负载率逐台列明，平均负载率50%。",
+      "state": "available"
+    },
+    "D711b596d3336": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟控制表：夏季26°C、冬季20°C，两方案一致。",
+      "state": "available"
+    },
+    "D770bd60c8b1a": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟使用资料：250人，两方案一致。",
+      "state": "available"
+    },
+    "D802d976e8e81": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟废物清单：岩棉边角料0.6 t，包装与辅材另列；末期全量拆分。",
+      "state": "available"
+    },
+    "D84ba274125d1": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟测绘表：使用面积4000 m²，两方案一致。",
+      "state": "available"
+    },
+    "D88225fdd4606": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟基线与模型记录S-ENERGY-01，参数版本固定。",
+      "state": "available"
+    },
+    "D8c2113277574": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟产品因子文件S-EPD-01：全部新增材料均有边界与单位一致的因子。",
+      "state": "available"
+    },
+    "D96d8eb70e0f3": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟废物运输计划：现场至处置设施30 km。",
+      "state": "available"
+    },
+    "D9d12f275f853": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟现状检查表：外墙状态及维护记录已列明。",
+      "state": "available"
+    },
+    "D9ee22e118d06": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟服务及工程量表：5000 m²办公楼、2000 m²保温面积。",
+      "state": "available"
+    },
+    "D9f548928e259": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟送货清单：同一供应地至现场100 km，材料批次与工程量对应。",
+      "state": "available"
+    },
+    "D9fb8572e3f9e": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟竣工图：既有外墙构造与热工参数已列明。",
+      "state": "available"
+    },
+    "Da586f1994377": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟因子S-ELEC-01：统一年份、地区和电力边界；数值仅供测试。",
+      "state": "available"
+    },
+    "Daab93550636f": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟构造和时程表：既有墙体保留，工作日08:00—18:00。",
+      "state": "available"
+    },
+    "Dab90d50f8b33": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟情景表：系统寿命30年，研究期20年，无整套替换；电网情景统一。",
+      "state": "available"
+    },
+    "Dae1c4a858159": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟测绘表：总建筑面积5000 m²。",
+      "state": "available"
+    },
+    "Db1b7484b7d04": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟计量图：同一办公建筑及冷热服务范围。",
+      "state": "available"
+    },
+    "Db42fcb00366b": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟能耗表：两方案均为电力，A=300000、B=260000 kWh/a。",
+      "state": "available"
+    },
+    "Db92c9313fbcb": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟施工方案：基层处理、粘贴、锚固和饰面各2000 m²。",
+      "state": "available"
+    },
+    "Dbf85d1042cac": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟处置模型S-WASTE-01：各处理活动能耗已给出。",
+      "state": "available"
+    },
+    "Dd3fd4d2a772a": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟施工设备台账：电动提升及搅拌设备合计200 h。",
+      "state": "available"
+    },
+    "Ddf39b8354c50": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟模型参数表：相同温度和占用设定，负荷随保温方案变化。",
+      "state": "available"
+    },
+    "De4a434388eaa": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟模型S-ENERGY-01：同一气象和服务条件，年度用电A=300000、B=260000 kWh。",
+      "state": "available"
+    },
+    "De5920de69054": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟处置方案：逐类废物流确定去向，不主张回收抵扣。",
+      "state": "available"
+    },
+    "De8d16960b0d1": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟情景：共同起点，20年评价期。",
+      "state": "available"
+    },
+    "Df7d8e23ceeca": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟服务清单：250人、相同工作时程与舒适要求。",
+      "state": "available"
+    },
+    "Df9e81537e38d": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟竣工档案：2010年。",
+      "state": "available"
+    },
+    "Dfa766856e2c4": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟分项表：冷热负荷及其他用电独立列出，其他用电保持一致。",
+      "state": "available"
+    },
+    "Dfd46bdb72df8": {
+      "note": "",
+      "source": "【纯模拟，非真实证据】模拟运维时程：工作日08:00—18:00，两方案一致。",
+      "state": "available"
+    }
+  },
+  "factors": [
+    {
+      "code": "F01",
+      "note": "模拟判断：新增岩棉、锚固件和饰面材料，需核算新增投入。",
+      "state": "applicable"
+    },
+    {
+      "code": "F04",
+      "note": "模拟判断：增加保温安装工序及现场能耗。",
+      "state": "applicable"
+    },
+    {
+      "code": "F05",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    },
+    {
+      "code": "F06",
+      "note": "模拟判断：新增材料需运抵现场。",
+      "state": "applicable"
+    },
+    {
+      "code": "F07",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    },
+    {
+      "code": "F08",
+      "note": "模拟判断：安装边角料与寿命末期材料需记录处理路径。",
+      "state": "applicable"
+    },
+    {
+      "code": "F09",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    },
+    {
+      "code": "F02",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    },
+    {
+      "code": "F03",
+      "note": "模拟判断：新增80 mm外墙保温，改变传热性能。",
+      "state": "applicable"
+    },
+    {
+      "code": "F10",
+      "note": "模拟判断：相同供能和因子作为共同条件。",
+      "state": "applicable"
+    },
+    {
+      "code": "F11",
+      "note": "模拟判断：保温改变冷热负荷和运行用能。",
+      "state": "applicable"
+    },
+    {
+      "code": "F12",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    },
+    {
+      "code": "F13",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    },
+    {
+      "code": "F14",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    },
+    {
+      "code": "F15",
+      "note": "模拟判断：相同占用时程和温度设定作为共同条件。",
+      "state": "applicable"
+    },
+    {
+      "code": "F16",
+      "note": "模拟判断：相同人数与密度作为服务比较条件。",
+      "state": "applicable"
+    },
+    {
+      "code": "F17",
+      "note": "模拟判断：5000 m²作为共同面积口径。",
+      "state": "applicable"
+    },
+    {
+      "code": "F18",
+      "note": "模拟判断：同一办公用途作为共同条件。",
+      "state": "applicable"
+    },
+    {
+      "code": "F21",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    },
+    {
+      "code": "F19",
+      "note": "模拟判断：既有建筑竣工年份与现状作为基线信息。",
+      "state": "applicable"
+    },
+    {
+      "code": "F20",
+      "note": "模拟判断：20年参考期需核实新增系统寿命与替换。",
+      "state": "applicable"
+    },
+    {
+      "code": "F22",
+      "note": "模拟判断：同一气象年作为运行比较条件。",
+      "state": "applicable"
+    },
+    {
+      "code": "F23",
+      "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。",
+      "state": "not_applicable"
+    }
+  ],
+  "measure_ids": [
+    1
+  ],
+  "measure_scope": "appendix_a",
+  "method_answers": {
+    "ccer_2a": "unconfirmed",
+    "ccer_2b": "unconfirmed",
+    "ccer_2c": "unconfirmed",
+    "ccer_2d": "unconfirmed",
+    "ccer_2e": "unconfirmed",
+    "ccer_2f": "unconfirmed",
+    "ccer_2g": "unconfirmed",
+    "ccer_2h": "unconfirmed",
+    "ccer_2i": "unconfirmed",
+    "ccer_2j": "unconfirmed"
+  },
+  "methodology": "CCER-06-001-V01",
+  "project": {
+    "building_type": "办公建筑，建筑面积5000 m²（模拟）",
+    "calculation_method": "统一生命周期模块、单位和排放因子情景；示例数据仅供工具测试",
+    "climate_context": "同一重庆典型气象年",
+    "energy_context": "两方案采用相同电网供电和供热条件",
+    "functional_service": "相同办公面积、占用人数、工作时程和室内温度要求",
+    "intervention": "方案A维持既有外墙；方案B新增80 mm岩棉保温，面积2000 m²，保留既有墙体，不更换暖通设备。全部数值为功能测试假设。",
+    "location": "重庆（模拟）",
+    "name": "模拟案例：既有办公楼外墙保温改造（非真实项目）",
+    "reference_period": "20年；两方案统一采用20年",
+    "system_boundary": "覆盖新增材料生产、运输、安装、运行变化、维修替换及寿命末期；模块D单列"
+  }
+}

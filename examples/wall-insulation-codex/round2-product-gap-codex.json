@@ -1,0 +1,2229 @@
+{
+  "engine_version": "1.0.0-rc1",
+  "input": {
+    "factors": [
+      {
+        "code": "F01",
+        "state": "applicable",
+        "note": "模拟判断：新增岩棉、锚固件和饰面材料，需核算新增投入。"
+      },
+      {
+        "code": "F04",
+        "state": "applicable",
+        "note": "模拟判断：增加保温安装工序及现场能耗。"
+      },
+      {
+        "code": "F05",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F06",
+        "state": "applicable",
+        "note": "模拟判断：新增材料需运抵现场。"
+      },
+      {
+        "code": "F07",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F08",
+        "state": "applicable",
+        "note": "模拟判断：安装边角料与寿命末期材料需记录处理路径。"
+      },
+      {
+        "code": "F09",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F02",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F03",
+        "state": "applicable",
+        "note": "模拟判断：新增80 mm外墙保温，改变传热性能。"
+      },
+      {
+        "code": "F10",
+        "state": "applicable",
+        "note": "模拟判断：相同供能和因子作为共同条件。"
+      },
+      {
+        "code": "F11",
+        "state": "applicable",
+        "note": "模拟判断：保温改变冷热负荷和运行用能。"
+      },
+      {
+        "code": "F12",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F13",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F14",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F15",
+        "state": "applicable",
+        "note": "模拟判断：相同占用时程和温度设定作为共同条件。"
+      },
+      {
+        "code": "F16",
+        "state": "applicable",
+        "note": "模拟判断：相同人数与密度作为服务比较条件。"
+      },
+      {
+        "code": "F17",
+        "state": "applicable",
+        "note": "模拟判断：5000 m²作为共同面积口径。"
+      },
+      {
+        "code": "F18",
+        "state": "applicable",
+        "note": "模拟判断：同一办公用途作为共同条件。"
+      },
+      {
+        "code": "F21",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      },
+      {
+        "code": "F19",
+        "state": "applicable",
+        "note": "模拟判断：既有建筑竣工年份与现状作为基线信息。"
+      },
+      {
+        "code": "F20",
+        "state": "applicable",
+        "note": "模拟判断：20年参考期需核实新增系统寿命与替换。"
+      },
+      {
+        "code": "F22",
+        "state": "applicable",
+        "note": "模拟判断：同一气象年作为运行比较条件。"
+      },
+      {
+        "code": "F23",
+        "state": "not_applicable",
+        "note": "模拟判断：本方案不改变该因素，也不依赖其新增条件。"
+      }
+    ],
+    "comparison": {
+      "functional_equivalence": "yes",
+      "reference_period": "yes",
+      "system_boundary": "yes",
+      "calculation_method": "yes"
+    },
+    "data_evidence": {
+      "D015e305d08fa": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟热工计算：既有U=1.50、改造U=0.40 W/(m²·K)，含热桥假设。",
+        "note": ""
+      },
+      "D044485a52ac0": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟运输台账：供应地到现场100 km。",
+        "note": ""
+      },
+      "D05b36669c4ad": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟用途证明：同一办公建筑。",
+        "note": ""
+      },
+      "D063ac4f38777": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟运输因子文件S-TR-01：按t·km，车型和年份匹配。",
+        "note": ""
+      },
+      "D091533cabac9": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟维护计划：第10年局部维修5%，对应材料与施工投入已列明。",
+        "note": ""
+      },
+      "D0b63417f1c40": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟物流记录：装载率80%，返空分配按同一方法处理。",
+        "note": ""
+      },
+      "D0dc6afd3cc02": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟保温系统声明：30年；20年内不整套替换，维修单列。",
+        "note": ""
+      },
+      "D120195be4721": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟设计图：外墙2000 m²、80 mm岩棉及配套辅材，A维持现状。",
+        "note": ""
+      },
+      "D319d0e9cff1a": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟施工清单：用电1000 kWh，材料损耗率3%，计入投入与废物流。",
+        "note": ""
+      },
+      "D31ffdfcc20e6": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟气象文件S-WEATHER-01：同一重庆典型气象年。",
+        "note": ""
+      },
+      "D36992b9d65cf": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟室内服务任务书：相同人数、温度、通风及办公时程。",
+        "note": ""
+      },
+      "D3b1ef565e609": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟产品性能表：导热系数0.040 W/(m·K)，防火与耐久满足设计假设。",
+        "note": ""
+      },
+      "D3c01ce0ef72f": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟运输合同：柴油货车，车型及额定载重已列明。",
+        "note": ""
+      },
+      "D41115c3456bd": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟密度：250人/5000 m²，0.05人/m²。",
+        "note": ""
+      },
+      "D4c881d0d3e7d": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟服务表：同一人数、时程和5000 m²面积，统一因子情景。",
+        "note": ""
+      },
+      "D55847d2e5bed": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟供货清单：主材及辅材合计20 t，包含采购损耗。",
+        "note": ""
+      },
+      "D5e06aec29c39": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟产品因子文件S-EPD-01：覆盖岩棉、胶粘剂、锚栓和饰面，单位及边界一致。",
+        "note": ""
+      },
+      "D65309d342602": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟寿命计划：主体剩余寿命不少于20年。",
+        "note": ""
+      },
+      "D69f706e7b376": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟业主任务书：20年。",
+        "note": ""
+      },
+      "D6c6ed0f30a5e": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟工程量表：保温2000 m²，80 mm厚，岩棉160 m³；辅材另列。",
+        "note": ""
+      },
+      "D6cae3fe5b4c7": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟设备记录：额定功率和负载率逐台列明，平均负载率50%。",
+        "note": ""
+      },
+      "D711b596d3336": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟控制表：夏季26°C、冬季20°C，两方案一致。",
+        "note": ""
+      },
+      "D770bd60c8b1a": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟使用资料：250人，两方案一致。",
+        "note": ""
+      },
+      "D802d976e8e81": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟废物清单：岩棉边角料0.6 t，包装与辅材另列；末期全量拆分。",
+        "note": ""
+      },
+      "D84ba274125d1": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟测绘表：使用面积4000 m²，两方案一致。",
+        "note": ""
+      },
+      "D88225fdd4606": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟基线与模型记录S-ENERGY-01，参数版本固定。",
+        "note": ""
+      },
+      "D8c2113277574": {
+        "state": "missing",
+        "source": "模拟：供应商产品因子尚未提供。",
+        "note": ""
+      },
+      "D96d8eb70e0f3": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟废物运输计划：现场至处置设施30 km。",
+        "note": ""
+      },
+      "D9d12f275f853": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟现状检查表：外墙状态及维护记录已列明。",
+        "note": ""
+      },
+      "D9ee22e118d06": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟服务及工程量表：5000 m²办公楼、2000 m²保温面积。",
+        "note": ""
+      },
+      "D9f548928e259": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟送货清单：同一供应地至现场100 km，材料批次与工程量对应。",
+        "note": ""
+      },
+      "D9fb8572e3f9e": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟竣工图：既有外墙构造与热工参数已列明。",
+        "note": ""
+      },
+      "Da586f1994377": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟因子S-ELEC-01：统一年份、地区和电力边界；数值仅供测试。",
+        "note": ""
+      },
+      "Daab93550636f": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟构造和时程表：既有墙体保留，工作日08:00—18:00。",
+        "note": ""
+      },
+      "Dab90d50f8b33": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟情景表：系统寿命30年，研究期20年，无整套替换；电网情景统一。",
+        "note": ""
+      },
+      "Dae1c4a858159": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟测绘表：总建筑面积5000 m²。",
+        "note": ""
+      },
+      "Db1b7484b7d04": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟计量图：同一办公建筑及冷热服务范围。",
+        "note": ""
+      },
+      "Db42fcb00366b": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟能耗表：两方案均为电力，A=300000、B=260000 kWh/a。",
+        "note": ""
+      },
+      "Db92c9313fbcb": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟施工方案：基层处理、粘贴、锚固和饰面各2000 m²。",
+        "note": ""
+      },
+      "Dbf85d1042cac": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟处置模型S-WASTE-01：各处理活动能耗已给出。",
+        "note": ""
+      },
+      "Dd3fd4d2a772a": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟施工设备台账：电动提升及搅拌设备合计200 h。",
+        "note": ""
+      },
+      "Ddf39b8354c50": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟模型参数表：相同温度和占用设定，负荷随保温方案变化。",
+        "note": ""
+      },
+      "De4a434388eaa": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟模型S-ENERGY-01：同一气象和服务条件，年度用电A=300000、B=260000 kWh。",
+        "note": ""
+      },
+      "De5920de69054": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟处置方案：逐类废物流确定去向，不主张回收抵扣。",
+        "note": ""
+      },
+      "De8d16960b0d1": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟情景：共同起点，20年评价期。",
+        "note": ""
+      },
+      "Df7d8e23ceeca": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟服务清单：250人、相同工作时程与舒适要求。",
+        "note": ""
+      },
+      "Df9e81537e38d": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟竣工档案：2010年。",
+        "note": ""
+      },
+      "Dfa766856e2c4": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟分项表：冷热负荷及其他用电独立列出，其他用电保持一致。",
+        "note": ""
+      },
+      "Dfd46bdb72df8": {
+        "state": "available",
+        "source": "【纯模拟，非真实证据】模拟运维时程：工作日08:00—18:00，两方案一致。",
+        "note": ""
+      }
+    },
+    "methodology": "CCER-06-001-V01",
+    "method_answers": {
+      "ccer_2a": "unconfirmed",
+      "ccer_2b": "unconfirmed",
+      "ccer_2c": "unconfirmed",
+      "ccer_2d": "unconfirmed",
+      "ccer_2e": "unconfirmed",
+      "ccer_2f": "unconfirmed",
+      "ccer_2g": "unconfirmed",
+      "ccer_2h": "unconfirmed",
+      "ccer_2i": "unconfirmed",
+      "ccer_2j": "unconfirmed"
+    },
+    "measure_ids": [
+      1
+    ],
+    "measure_scope": "appendix_a",
+    "activities": {
+      "demolition": "no",
+      "waste": "yes",
+      "reuse": "no"
+    },
+    "project": {
+      "building_type": "办公建筑，建筑面积5000 m²（模拟）",
+      "calculation_method": "统一生命周期模块、单位和排放因子情景；示例数据仅供工具测试",
+      "climate_context": "同一重庆典型气象年",
+      "energy_context": "两方案采用相同电网供电和供热条件",
+      "functional_service": "相同办公面积、占用人数、工作时程和室内温度要求",
+      "intervention": "方案A维持既有外墙；方案B新增80 mm岩棉保温，面积2000 m²，保留既有墙体，不更换暖通设备。全部数值为功能测试假设。",
+      "location": "重庆（模拟）",
+      "name": "模拟案例：既有办公楼外墙保温改造（非真实项目）",
+      "reference_period": "20年；两方案统一采用20年",
+      "system_boundary": "覆盖新增材料生产、运输、安装、运行变化、维修替换及寿命末期；模块D单列"
+    }
+  },
+  "data_hashes": {
+    "ccer-information-codex.json": "10a5c2b9f282e0d8f6aad4a93f9b952ebc316ab0de81597b81cd8b8c28b26b4b",
+    "ccer-measures-codex.json": "9309493e35a7c6ad670f13b571bcaedfc3995ec74fd15baeab7056dbcfb5ecbe",
+    "data-provenance-codex.json": "85cde534fd3ec0bd45bf897b537717f8dee0e46462e9d9e0e18ed5ceba60652e",
+    "method-checks-codex.json": "ef0661df6a4008e540e0d68fa4d1810ddd455de37cc301293bbf31f93186ba85",
+    "presets-codex.json": "9bf07370aa582ba67c0990e7b8e9a34f1522a2ea4c974f8321d6ead49197ede2",
+    "rules-current-codex.json": "bca6a041dfc85770abd0fc29f42820a8da968d3d2af5f13b559ec71431c72d37",
+    "standard-coverage-codex.json": "1abb79cffb682e57359bec31ce5957df30fa770231815ee9837103f2bd05d73f"
+  },
+  "comparison": {
+    "status": "additional_information_required",
+    "reasons": [
+      "1项必要信息缺失或待核实。"
+    ],
+    "checks": {
+      "functional_equivalence": "yes",
+      "reference_period": "yes",
+      "system_boundary": "yes",
+      "calculation_method": "yes"
+    }
+  },
+  "application": {
+    "status": "evidence_incomplete",
+    "reasons": [
+      "2a：基准期和计入期使用功能一致",
+      "2b：基准期各月使用不少于160小时",
+      "2c：改造前节能设计符合指定标准",
+      "2d：至少一项附录A措施及比例、性能达标",
+      "2e：不含条款列出的三类暖通系统",
+      "2f：连续计量并定期记录",
+      "2g：满足改造前基准期及改造后联网要求",
+      "2h：产权、暖通所有权或有效授权",
+      "2i：未纳入试点碳市场管理",
+      "2j：符合法律、标准与行业政策"
+    ],
+    "checks": [
+      {
+        "id": "ccer_2a",
+        "clause": "2a",
+        "label": "Building function is consistent between the baseline and crediting periods",
+        "label_zh": "基准期和计入期使用功能一致",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2b",
+        "clause": "2b",
+        "label": "The building was used for at least 160 hours in every baseline month",
+        "label_zh": "基准期各月使用不少于160小时",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2c",
+        "clause": "2c",
+        "label": "The pre-retrofit design complies with the specified energy-efficiency standard",
+        "label_zh": "改造前节能设计符合指定标准",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2d",
+        "clause": "2d",
+        "label": "At least one Appendix A measure meets the required proportion and performance",
+        "label_zh": "至少一项附录A措施及比例、性能达标",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2e",
+        "clause": "2e",
+        "label": "The project excludes the three HVAC-system types listed by the methodology",
+        "label_zh": "不含条款列出的三类暖通系统",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2f",
+        "clause": "2f",
+        "label": "Energy is continuously metered and recorded at the required frequency",
+        "label_zh": "连续计量并定期记录",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2g",
+        "clause": "2g",
+        "label": "Baseline-period and post-retrofit platform connection requirements are met",
+        "label_zh": "满足改造前基准期及改造后联网要求",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2h",
+        "clause": "2h",
+        "label": "Building and HVAC ownership or valid authorisation is demonstrated",
+        "label_zh": "产权、暖通所有权或有效授权",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2i",
+        "clause": "2i",
+        "label": "The project is not managed under a pilot carbon market",
+        "label_zh": "未纳入试点碳市场管理",
+        "answer": "unconfirmed"
+      },
+      {
+        "id": "ccer_2j",
+        "clause": "2j",
+        "label": "The project complies with applicable laws, standards and sector policies",
+        "label_zh": "符合法律、标准与行业政策",
+        "answer": "unconfirmed"
+      }
+    ]
+  },
+  "data_requests": [
+    {
+      "id": "D6c6ed0f30a5e",
+      "label": "工程量",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟工程量表：保温2000 m²，80 mm厚，岩棉160 m³；辅材另列。",
+      "note": ""
+    },
+    {
+      "id": "D5e06aec29c39",
+      "label": "产品或区域因子",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟产品因子文件S-EPD-01：覆盖岩棉、胶粘剂、锚栓和饰面，单位及边界一致。",
+      "note": ""
+    },
+    {
+      "id": "D3b1ef565e609",
+      "label": "性能",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟产品性能表：导热系数0.040 W/(m·K)，防火与耐久满足设计假设。",
+      "note": ""
+    },
+    {
+      "id": "D9f548928e259",
+      "label": "供应地和运输信息",
+      "rules": [
+        "F01"
+      ],
+      "supported_judgements": [
+        "产品或构件物化碳，供应运输碳，适用时追加后续碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟送货清单：同一供应地至现场100 km，材料批次与工程量对应。",
+      "note": ""
+    },
+    {
+      "id": "Db92c9313fbcb",
+      "label": "工序数量",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟施工方案：基层处理、粘贴、锚固和饰面各2000 m²。",
+      "note": ""
+    },
+    {
+      "id": "Dd3fd4d2a772a",
+      "label": "设备时长",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟施工设备台账：电动提升及搅拌设备合计200 h。",
+      "note": ""
+    },
+    {
+      "id": "D6cae3fe5b4c7",
+      "label": "负荷",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟设备记录：额定功率和负载率逐台列明，平均负载率50%。",
+      "note": ""
+    },
+    {
+      "id": "D319d0e9cff1a",
+      "label": "燃料电力及损耗",
+      "rules": [
+        "F04"
+      ],
+      "supported_judgements": [
+        "分工序施工碳，工厂与现场转移量，相关运输碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟施工清单：用电1000 kWh，材料损耗率3%，计入投入与废物流。",
+      "note": ""
+    },
+    {
+      "id": "D55847d2e5bed",
+      "label": "质量",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟供货清单：主材及辅材合计20 t，包含采购损耗。",
+      "note": ""
+    },
+    {
+      "id": "D044485a52ac0",
+      "label": "里程",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟运输台账：供应地到现场100 km。",
+      "note": ""
+    },
+    {
+      "id": "D3c01ce0ef72f",
+      "label": "车型",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟运输合同：柴油货车，车型及额定载重已列明。",
+      "note": ""
+    },
+    {
+      "id": "D0b63417f1c40",
+      "label": "装载与返空",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟物流记录：装载率80%，返空分配按同一方法处理。",
+      "note": ""
+    },
+    {
+      "id": "D063ac4f38777",
+      "label": "运输因子",
+      "rules": [
+        "F06"
+      ],
+      "supported_judgements": [
+        "分运输活动碳，受供应选择影响的相关物化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟运输因子文件S-TR-01：按t·km，车型和年份匹配。",
+      "note": ""
+    },
+    {
+      "id": "D802d976e8e81",
+      "label": "废物种类与质量",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟废物清单：岩棉边角料0.6 t，包装与辅材另列；末期全量拆分。",
+      "note": ""
+    },
+    {
+      "id": "De5920de69054",
+      "label": "处理率",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟处置方案：逐类废物流确定去向，不主张回收抵扣。",
+      "note": ""
+    },
+    {
+      "id": "Dbf85d1042cac",
+      "label": "能耗",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟处置模型S-WASTE-01：各处理活动能耗已给出。",
+      "note": ""
+    },
+    {
+      "id": "D96d8eb70e0f3",
+      "label": "运距",
+      "rules": [
+        "F08"
+      ],
+      "supported_judgements": [
+        "运输，加工，处置碳，回收收益另列"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟废物运输计划：现场至处置设施30 km。",
+      "note": ""
+    },
+    {
+      "id": "D120195be4721",
+      "label": "构造工程量",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟设计图：外墙2000 m²、80 mm岩棉及配套辅材，A维持现状。",
+      "note": ""
+    },
+    {
+      "id": "D8c2113277574",
+      "label": "产品因子",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "missing",
+      "source": "模拟：供应商产品因子尚未提供。",
+      "note": ""
+    },
+    {
+      "id": "D015e305d08fa",
+      "label": "热工参数",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟热工计算：既有U=1.50、改造U=0.40 W/(m²·K)，含热桥假设。",
+      "note": ""
+    },
+    {
+      "id": "De4a434388eaa",
+      "label": "能耗模型",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟模型S-ENERGY-01：同一气象和服务条件，年度用电A=300000、B=260000 kWh。",
+      "note": ""
+    },
+    {
+      "id": "Dab90d50f8b33",
+      "label": "寿命及电网情景",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟情景表：系统寿命30年，研究期20年，无整套替换；电网情景统一。",
+      "note": ""
+    },
+    {
+      "id": "Db42fcb00366b",
+      "label": "分载体能耗",
+      "rules": [
+        "F10"
+      ],
+      "supported_judgements": [
+        "分能源载体运行碳，情景累计运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：能源供应方：能源来源及因子；运维方：分载体消耗；设计方：供能方案"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟能耗表：两方案均为电力，A=300000、B=260000 kWh/a。",
+      "note": ""
+    },
+    {
+      "id": "Da586f1994377",
+      "label": "对应地区及年份排放因子",
+      "rules": [
+        "F10"
+      ],
+      "supported_judgements": [
+        "分能源载体运行碳，情景累计运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：能源供应方：能源来源及因子；运维方：分载体消耗；设计方：供能方案"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟因子S-ELEC-01：统一年份、地区和电力边界；数值仅供测试。",
+      "note": ""
+    },
+    {
+      "id": "Dfa766856e2c4",
+      "label": "分项能耗",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟分项表：冷热负荷及其他用电独立列出，其他用电保持一致。",
+      "note": ""
+    },
+    {
+      "id": "Db1b7484b7d04",
+      "label": "计量边界",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟计量图：同一办公建筑及冷热服务范围。",
+      "note": ""
+    },
+    {
+      "id": "D4c881d0d3e7d",
+      "label": "服务量及排放因子",
+      "rules": [
+        "F11"
+      ],
+      "supported_judgements": [
+        "运行碳总量，按明确服务量计算的运行碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟服务表：同一人数、时程和5000 m²面积，统一因子情景。",
+      "note": ""
+    },
+    {
+      "id": "Dfd46bdb72df8",
+      "label": "实际占用时程",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟运维时程：工作日08:00—18:00，两方案一致。",
+      "note": ""
+    },
+    {
+      "id": "D711b596d3336",
+      "label": "控制设定",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟控制表：夏季26°C、冬季20°C，两方案一致。",
+      "note": ""
+    },
+    {
+      "id": "D88225fdd4606",
+      "label": "负荷或能耗记录",
+      "rules": [
+        "F15"
+      ],
+      "supported_judgements": [
+        "服务需求下的运行碳，相对基线的碳差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟基线与模型记录S-ENERGY-01，参数版本固定。",
+      "note": ""
+    },
+    {
+      "id": "D770bd60c8b1a",
+      "label": "实际人数",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟使用资料：250人，两方案一致。",
+      "note": ""
+    },
+    {
+      "id": "D41115c3456bd",
+      "label": "占用密度",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟密度：250人/5000 m²，0.05人/m²。",
+      "note": ""
+    },
+    {
+      "id": "Df7d8e23ceeca",
+      "label": "时程和服务量",
+      "rules": [
+        "F16"
+      ],
+      "supported_judgements": [
+        "运行碳总量，人均或服务量归一化碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟服务清单：250人、相同工作时程与舒适要求。",
+      "note": ""
+    },
+    {
+      "id": "Dae1c4a858159",
+      "label": "建筑面积",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟测绘表：总建筑面积5000 m²。",
+      "note": ""
+    },
+    {
+      "id": "D84ba274125d1",
+      "label": "使用面积",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟测绘表：使用面积4000 m²，两方案一致。",
+      "note": ""
+    },
+    {
+      "id": "D9ee22e118d06",
+      "label": "服务量及相关工程量",
+      "rules": [
+        "F17"
+      ],
+      "supported_judgements": [
+        "建筑碳总量，按一致面积定义的碳强度"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟服务及工程量表：5000 m²办公楼、2000 m²保温面积。",
+      "note": ""
+    },
+    {
+      "id": "D05b36669c4ad",
+      "label": "用途",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟用途证明：同一办公建筑。",
+      "note": ""
+    },
+    {
+      "id": "D36992b9d65cf",
+      "label": "服务水平",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟室内服务任务书：相同人数、温度、通风及办公时程。",
+      "note": ""
+    },
+    {
+      "id": "Daab93550636f",
+      "label": "构造配置和使用时程",
+      "rules": [
+        "F18"
+      ],
+      "supported_judgements": [
+        "类型对应的碳总量及服务归一化结果"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟构造和时程表：既有墙体保留，工作日08:00—18:00。",
+      "note": ""
+    },
+    {
+      "id": "Df9e81537e38d",
+      "label": "建成年份",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟竣工档案：2010年。",
+      "note": ""
+    },
+    {
+      "id": "D9fb8572e3f9e",
+      "label": "既有构造",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟竣工图：既有外墙构造与热工参数已列明。",
+      "note": ""
+    },
+    {
+      "id": "D9d12f275f853",
+      "label": "维护与性能记录",
+      "rules": [
+        "F19"
+      ],
+      "supported_judgements": [
+        "年代分组的碳结果，改造相关新增与运行碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟现状检查表：外墙状态及维护记录已列明。",
+      "note": ""
+    },
+    {
+      "id": "D69f706e7b376",
+      "label": "研究期",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟业主任务书：20年。",
+      "note": ""
+    },
+    {
+      "id": "D65309d342602",
+      "label": "剩余寿命",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟寿命计划：主体剩余寿命不少于20年。",
+      "note": ""
+    },
+    {
+      "id": "D0dc6afd3cc02",
+      "label": "替换周期",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟保温系统声明：30年；20年内不整套替换，维修单列。",
+      "note": ""
+    },
+    {
+      "id": "D091533cabac9",
+      "label": "维修量及排放",
+      "rules": [
+        "F20"
+      ],
+      "supported_judgements": [
+        "参考期内累计碳，维修替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟维护计划：第10年局部维修5%，对应材料与施工投入已列明。",
+      "note": ""
+    },
+    {
+      "id": "D31ffdfcc20e6",
+      "label": "气象文件",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟气象文件S-WEATHER-01：同一重庆典型气象年。",
+      "note": ""
+    },
+    {
+      "id": "De8d16960b0d1",
+      "label": "情景年份",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟情景：共同起点，20年评价期。",
+      "note": ""
+    },
+    {
+      "id": "Ddf39b8354c50",
+      "label": "建筑负荷与控制设定",
+      "rules": [
+        "F22"
+      ],
+      "supported_judgements": [
+        "气候条件下的运行碳及差额"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗"
+      ],
+      "state": "available",
+      "source": "【纯模拟，非真实证据】模拟模型参数表：相同温度和占用设定，负荷随保温方案变化。",
+      "note": ""
+    }
+  ],
+  "missing_information": [
+    {
+      "id": "D8c2113277574",
+      "label": "产品因子",
+      "rules": [
+        "F03"
+      ],
+      "supported_judgements": [
+        "新增围护物化碳，运行碳，寿命内替换碳"
+      ],
+      "providers": [
+        "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据"
+      ],
+      "state": "missing",
+      "source": "模拟：供应商产品因子尚未提供。",
+      "note": ""
+    }
+  ],
+  "requirements": {
+    "joint_results": [
+      "产品或构件物化碳，供应运输碳，适用时追加后续碳",
+      "分工序施工碳，工厂与现场转移量，相关运输碳",
+      "分运输活动碳，受供应选择影响的相关物化碳",
+      "运输，加工，处置碳，回收收益另列",
+      "新增围护物化碳，运行碳，寿命内替换碳",
+      "分能源载体运行碳，情景累计运行碳",
+      "运行碳总量，按明确服务量计算的运行碳强度",
+      "服务需求下的运行碳，相对基线的碳差额",
+      "运行碳总量，人均或服务量归一化碳",
+      "建筑碳总量，按一致面积定义的碳强度",
+      "类型对应的碳总量及服务归一化结果",
+      "年代分组的碳结果，改造相关新增与运行碳",
+      "参考期内累计碳，维修替换碳",
+      "气候条件下的运行碳及差额"
+    ],
+    "conditions": [
+      "同等承载或其他功能，一致数量单位和产品因子边界",
+      "同一完成工程量，工厂与现场覆盖一致",
+      "相同交付数量及核算段，分别记录运距，装载率和返空，计算方法一致",
+      "处理边界，分配方法和收益归属一致",
+      "同等室内服务，气候与参考期相容，供能差异区分背景与决策变量",
+      "地区，年份，因子边界一致，区分电气化与电网脱碳",
+      "相同服务范围，计量期间，气象或校正办法",
+      "同等可接受舒适水平，同一气象与观测期间",
+      "区分人口背景与建筑实际占用，服务水平和时长明确",
+      "面积定义与服务功能一致，总量和强度并列",
+      "功能差异不得隐藏在同一面积强度中",
+      "年代为背景或约束，不直接解释为减碳动作",
+      "参考研究期与构件寿命分开，替换次数按一致方法分别计算",
+      "比较技术效应时统一气候，比较气候效应时显式保留差异"
+    ]
+  },
+  "rules": [
+    {
+      "code": "F01",
+      "name": "建材选择与用量",
+      "group": "材料与施工",
+      "trigger": "改变材料品种、配比、用量或供应来源",
+      "joint_results": "产品或构件物化碳，供应运输碳，适用时追加后续碳",
+      "conditions": "同等承载或其他功能，一致数量单位和产品因子边界",
+      "data": "工程量，产品或区域因子，性能，供应地和运输信息",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：工程量与性能；供应商：产品因子与供货地；施工方：实物量与交付记录",
+      "requirements": [
+        {
+          "id": "D6c6ed0f30a5e",
+          "label": "工程量"
+        },
+        {
+          "id": "D5e06aec29c39",
+          "label": "产品或区域因子"
+        },
+        {
+          "id": "D3b1ef565e609",
+          "label": "性能"
+        },
+        {
+          "id": "D9f548928e259",
+          "label": "供应地和运输信息"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：新增岩棉、锚固件和饰面材料，需核算新增投入。"
+    },
+    {
+      "code": "F04",
+      "name": "施工工艺与能耗",
+      "group": "材料与施工",
+      "trigger": "改变现场工艺、装配方式或施工设备安排",
+      "joint_results": "分工序施工碳，工厂与现场转移量，相关运输碳",
+      "conditions": "同一完成工程量，工厂与现场覆盖一致",
+      "data": "工序数量，设备时长，负荷，燃料电力及损耗",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：施工方：工序、设备与能耗；预制厂：生产投入；物流方：交付运输",
+      "requirements": [
+        {
+          "id": "Db92c9313fbcb",
+          "label": "工序数量"
+        },
+        {
+          "id": "Dd3fd4d2a772a",
+          "label": "设备时长"
+        },
+        {
+          "id": "D6cae3fe5b4c7",
+          "label": "负荷"
+        },
+        {
+          "id": "D319d0e9cff1a",
+          "label": "燃料电力及损耗"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：增加保温安装工序及现场能耗。"
+    },
+    {
+      "code": "F06",
+      "name": "运输方式及运输距离",
+      "group": "材料与施工",
+      "trigger": "改变供应地、运输方式或物流安排",
+      "joint_results": "分运输活动碳，受供应选择影响的相关物化碳",
+      "conditions": "相同交付数量及核算段，分别记录运距，装载率和返空，计算方法一致",
+      "data": "质量，里程，车型，装载与返空，运输因子",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：供应商与物流方：质量、起讫地、车型及装载；施工方：收货核验",
+      "requirements": [
+        {
+          "id": "D55847d2e5bed",
+          "label": "质量"
+        },
+        {
+          "id": "D044485a52ac0",
+          "label": "里程"
+        },
+        {
+          "id": "D3c01ce0ef72f",
+          "label": "车型"
+        },
+        {
+          "id": "D0b63417f1c40",
+          "label": "装载与返空"
+        },
+        {
+          "id": "D063ac4f38777",
+          "label": "运输因子"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：新增材料需运抵现场。"
+    },
+    {
+      "code": "F08",
+      "name": "废弃物处理",
+      "group": "材料与施工",
+      "trigger": "改变废物处理路径或处理率",
+      "joint_results": "运输，加工，处置碳，回收收益另列",
+      "conditions": "处理边界，分配方法和收益归属一致",
+      "data": "废物种类与质量，处理率，能耗，运距",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：施工与处置方：废物数量、去向和处理能耗；回收方：接收凭据",
+      "requirements": [
+        {
+          "id": "D802d976e8e81",
+          "label": "废物种类与质量"
+        },
+        {
+          "id": "De5920de69054",
+          "label": "处理率"
+        },
+        {
+          "id": "Dbf85d1042cac",
+          "label": "能耗"
+        },
+        {
+          "id": "D96d8eb70e0f3",
+          "label": "运距"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：安装边角料与寿命末期材料需记录处理路径。"
+    },
+    {
+      "code": "F03",
+      "name": "围护结构",
+      "group": "设计与结构",
+      "trigger": "改变围护材料、厚度、开口或气密性",
+      "joint_results": "新增围护物化碳，运行碳，寿命内替换碳",
+      "conditions": "同等室内服务，气候与参考期相容，供能差异区分背景与决策变量",
+      "data": "构造工程量，产品因子，热工参数，能耗模型，寿命及电网情景",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：设计方：构造、热工与能耗模型；供应商：产品与寿命；施工方：工程量；运维方：运行数据",
+      "requirements": [
+        {
+          "id": "D120195be4721",
+          "label": "构造工程量"
+        },
+        {
+          "id": "D8c2113277574",
+          "label": "产品因子"
+        },
+        {
+          "id": "D015e305d08fa",
+          "label": "热工参数"
+        },
+        {
+          "id": "De4a434388eaa",
+          "label": "能耗模型"
+        },
+        {
+          "id": "Dab90d50f8b33",
+          "label": "寿命及电网情景"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：新增80 mm外墙保温，改变传热性能。"
+    },
+    {
+      "code": "F10",
+      "name": "能源结构",
+      "group": "运营与能源",
+      "trigger": "改变燃料、电气化比例或供能来源",
+      "joint_results": "分能源载体运行碳，情景累计运行碳",
+      "conditions": "地区，年份，因子边界一致，区分电气化与电网脱碳",
+      "data": "分载体能耗，对应地区及年份排放因子",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：能源供应方：能源来源及因子；运维方：分载体消耗；设计方：供能方案",
+      "requirements": [
+        {
+          "id": "Db42fcb00366b",
+          "label": "分载体能耗"
+        },
+        {
+          "id": "Da586f1994377",
+          "label": "对应地区及年份排放因子"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：相同供能和因子作为共同条件。"
+    },
+    {
+      "code": "F11",
+      "name": "运行能源消耗",
+      "group": "运营与能源",
+      "trigger": "比较建筑运行需求或能耗变化",
+      "joint_results": "运行碳总量，按明确服务量计算的运行碳强度",
+      "conditions": "相同服务范围，计量期间，气象或校正办法",
+      "data": "分项能耗，计量边界，服务量及排放因子",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：运维方：分项能耗与计量范围；能源供应方：账单；使用方：服务量",
+      "requirements": [
+        {
+          "id": "Dfa766856e2c4",
+          "label": "分项能耗"
+        },
+        {
+          "id": "Db1b7484b7d04",
+          "label": "计量边界"
+        },
+        {
+          "id": "D4c881d0d3e7d",
+          "label": "服务量及排放因子"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：保温改变冷热负荷和运行用能。"
+    },
+    {
+      "code": "F15",
+      "name": "使用行为与时间",
+      "group": "使用与信息",
+      "trigger": "改变占用时程、设定温度或启停策略",
+      "joint_results": "服务需求下的运行碳，相对基线的碳差额",
+      "conditions": "同等可接受舒适水平，同一气象与观测期间",
+      "data": "实际占用时程，控制设定，负荷或能耗记录",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方与运维方：时程、设定和运行记录；设计方：舒适与负荷条件",
+      "requirements": [
+        {
+          "id": "Dfd46bdb72df8",
+          "label": "实际占用时程"
+        },
+        {
+          "id": "D711b596d3336",
+          "label": "控制设定"
+        },
+        {
+          "id": "D88225fdd4606",
+          "label": "负荷或能耗记录"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：相同占用时程和温度设定作为共同条件。"
+    },
+    {
+      "code": "F16",
+      "name": "使用人数与占用强度",
+      "group": "使用与信息",
+      "trigger": "改变使用人数、占用密度或服务承载",
+      "joint_results": "运行碳总量，人均或服务量归一化碳",
+      "conditions": "区分人口背景与建筑实际占用，服务水平和时长明确",
+      "data": "实际人数，占用密度，时程和服务量",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：使用方：人数与占用记录；运维方：时程与服务量",
+      "requirements": [
+        {
+          "id": "D770bd60c8b1a",
+          "label": "实际人数"
+        },
+        {
+          "id": "D41115c3456bd",
+          "label": "占用密度"
+        },
+        {
+          "id": "Df7d8e23ceeca",
+          "label": "时程和服务量"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：相同人数与密度作为服务比较条件。"
+    },
+    {
+      "code": "F17",
+      "name": "建筑面积",
+      "group": "使用与信息",
+      "trigger": "改变建筑规模、有效空间或归一化面积",
+      "joint_results": "建筑碳总量，按一致面积定义的碳强度",
+      "conditions": "面积定义与服务功能一致，总量和强度并列",
+      "data": "建筑面积，使用面积，服务量及相关工程量",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方及测绘方：面积证明；设计方：空间和功能；使用方：服务量",
+      "requirements": [
+        {
+          "id": "Dae1c4a858159",
+          "label": "建筑面积"
+        },
+        {
+          "id": "D84ba274125d1",
+          "label": "使用面积"
+        },
+        {
+          "id": "D9ee22e118d06",
+          "label": "服务量及相关工程量"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：5000 m²作为共同面积口径。"
+    },
+    {
+      "code": "F18",
+      "name": "建筑类型",
+      "group": "使用与信息",
+      "trigger": "比较不同用途或建筑原型",
+      "joint_results": "类型对应的碳总量及服务归一化结果",
+      "conditions": "功能差异不得隐藏在同一面积强度中",
+      "data": "用途，服务水平，构造配置和使用时程",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方与使用方：用途及服务内容；设计方：构造与系统；运维方：时程",
+      "requirements": [
+        {
+          "id": "D05b36669c4ad",
+          "label": "用途"
+        },
+        {
+          "id": "D36992b9d65cf",
+          "label": "服务水平"
+        },
+        {
+          "id": "Daab93550636f",
+          "label": "构造配置和使用时程"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：同一办公用途作为共同条件。"
+    },
+    {
+      "code": "F19",
+      "name": "建造年代",
+      "group": "环境与时间背景",
+      "trigger": "以建成年代区分既有建筑状态或改造路径",
+      "joint_results": "年代分组的碳结果，改造相关新增与运行碳",
+      "conditions": "年代为背景或约束，不直接解释为减碳动作",
+      "data": "建成年份，既有构造，维护与性能记录",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：竣工与改造档案；设计方：既有构造与性能；运维方：维护记录",
+      "requirements": [
+        {
+          "id": "Df9e81537e38d",
+          "label": "建成年份"
+        },
+        {
+          "id": "D9fb8572e3f9e",
+          "label": "既有构造"
+        },
+        {
+          "id": "D9d12f275f853",
+          "label": "维护与性能记录"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：既有建筑竣工年份与现状作为基线信息。"
+    },
+    {
+      "code": "F20",
+      "name": "建筑及构件寿命",
+      "group": "环境与时间背景",
+      "trigger": "需要评价参考期内的累计结果，或措施涉及既有剩余寿命、新增部件寿命及替换",
+      "joint_results": "参考期内累计碳，维修替换碳",
+      "conditions": "参考研究期与构件寿命分开，替换次数按一致方法分别计算",
+      "data": "研究期，剩余寿命，替换周期，维修量及排放",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：产权方：剩余使用计划；设计及设备供应方：寿命依据；运维方：维修与替换记录",
+      "requirements": [
+        {
+          "id": "D69f706e7b376",
+          "label": "研究期"
+        },
+        {
+          "id": "D65309d342602",
+          "label": "剩余寿命"
+        },
+        {
+          "id": "D0dc6afd3cc02",
+          "label": "替换周期"
+        },
+        {
+          "id": "D091533cabac9",
+          "label": "维修量及排放"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：20年参考期需核实新增系统寿命与替换。"
+    },
+    {
+      "code": "F22",
+      "name": "气候条件",
+      "group": "环境与时间背景",
+      "trigger": "气候影响受评价的运行负荷，或开展跨气候、未来气候情景比较",
+      "joint_results": "气候条件下的运行碳及差额",
+      "conditions": "比较技术效应时统一气候，比较气候效应时显式保留差异",
+      "data": "气象文件，情景年份，建筑负荷与控制设定",
+      "providers": "需求方：本次比较的委托或决策组织；候选提供方及材料：气象机构：观测与气象文件；设计方：负荷模型；运维方：设定与能耗",
+      "requirements": [
+        {
+          "id": "D31ffdfcc20e6",
+          "label": "气象文件"
+        },
+        {
+          "id": "De8d16960b0d1",
+          "label": "情景年份"
+        },
+        {
+          "id": "Ddf39b8354c50",
+          "label": "建筑负荷与控制设定"
+        }
+      ],
+      "state": "applicable",
+      "note": "模拟判断：同一气象年作为运行比较条件。"
+    }
+  ],
+  "ccer_routing": {
+    "items": [
+      {
+        "id": "I01",
+        "label": "建筑类型与使用功能",
+        "measure_scope": "全部9项",
+        "rules": "F18",
+        "route": "可直接沿用",
+        "comparison_use": "确定功能等效和建筑类型",
+        "ccer_use": "核查既有公共建筑属性及基准期与计入期使用功能",
+        "clause": "2a;4.1;6.1",
+        "providers": [
+          "业主",
+          "设计方",
+          "运维方"
+        ],
+        "needed_by": "基准期开始前",
+        "basis": "信息含义一致；申报时另需形成可核查证明",
+        "trigger": "core"
+      },
+      {
+        "id": "I02",
+        "label": "技术措施名称与实施对象",
+        "measure_scope": "全部9项",
+        "rules": "F03或F12",
+        "route": "可直接沿用",
+        "comparison_use": "界定方案改变的构件或设备",
+        "ccer_use": "匹配附录A的合格技术措施",
+        "clause": "2d;附录A",
+        "providers": [
+          "设计方",
+          "业主"
+        ],
+        "needed_by": "方案确定时",
+        "basis": "方案清单可直接用于措施匹配",
+        "trigger": "core"
+      },
+      {
+        "id": "I03",
+        "label": "改造后热工或设备性能参数",
+        "measure_scope": "全部9项",
+        "rules": "F03或F12",
+        "route": "可直接沿用",
+        "comparison_use": "计算运行变化并核实服务性能",
+        "ccer_use": "核查附录A最低性能要求",
+        "clause": "2d;附录A",
+        "providers": [
+          "设计方",
+          "供应商",
+          "检测机构"
+        ],
+        "needed_by": "采购定标前并在验收时确认",
+        "basis": "同一技术参数服务于方案计算和准入核查",
+        "trigger": "core"
+      },
+      {
+        "id": "I04",
+        "label": "实施面积或额定冷量/热量比例",
+        "measure_scope": "全部9项",
+        "rules": "F17或F12",
+        "route": "需按方法学转换",
+        "comparison_use": "描述方案实施规模",
+        "ccer_use": "按附录A分母计算80%或66%的实施比例",
+        "clause": "2d;附录A",
+        "providers": [
+          "设计方",
+          "设备供应商",
+          "施工方"
+        ],
+        "needed_by": "方案定稿前并在竣工时确认",
+        "basis": "需将工程量或设备清单转换为方法学规定比例",
+        "trigger": "core"
+      },
+      {
+        "id": "I05",
+        "label": "改造前供暖通风空调系统能耗",
+        "measure_scope": "全部9项",
+        "rules": "F11",
+        "route": "需按方法学转换",
+        "comparison_use": "建立运行基线和估算节能量",
+        "ccer_use": "形成连续24个月且按月分列的基准期能源数据",
+        "clause": "4.10;6.1;6.3;7",
+        "providers": [
+          "运维方",
+          "能源供应方"
+        ],
+        "needed_by": "改造前连续24个月",
+        "basis": "时间范围和系统边界均须按方法学重组",
+        "trigger": "core"
+      },
+      {
+        "id": "I06",
+        "label": "改造后供暖通风空调系统能耗",
+        "measure_scope": "全部9项",
+        "rules": "F11",
+        "route": "需按方法学转换",
+        "comparison_use": "计算方案实施后的运行碳",
+        "ccer_use": "按月核算计入期项目排放",
+        "clause": "6.4;6.6;7",
+        "providers": [
+          "运维方",
+          "能源供应方"
+        ],
+        "needed_by": "计入期持续取得",
+        "basis": "需按项目边界和监测频次重组",
+        "trigger": "core"
+      },
+      {
+        "id": "I07",
+        "label": "能源排放因子与输配电损失参数",
+        "measure_scope": "全部9项",
+        "rules": "F10",
+        "route": "需按方法学转换",
+        "comparison_use": "将能源消耗转换为运行碳",
+        "ccer_use": "使用方法学规定的组合边际因子及相关参数",
+        "clause": "6.3;6.4",
+        "providers": [
+          "主管部门公开数据",
+          "核算方"
+        ],
+        "needed_by": "每个核算期",
+        "basis": "因子类型和更新时间与生命周期情景不同",
+        "trigger": "core"
+      },
+      {
+        "id": "I08",
+        "label": "供暖通风空调系统边界与计量点位",
+        "measure_scope": "全部9项",
+        "rules": "F14",
+        "route": "需按方法学转换",
+        "comparison_use": "识别措施与其他系统的交互",
+        "ccer_use": "建立方法学项目边界并配置计量点位",
+        "clause": "5.1;7;附录B",
+        "providers": [
+          "设计方",
+          "运维方",
+          "计量服务机构"
+        ],
+        "needed_by": "基准期开始前",
+        "basis": "需把建筑级系统关系转换为方法学边界和仪表布置",
+        "trigger": "core"
+      },
+      {
+        "id": "I09",
+        "label": "建筑使用时间",
+        "measure_scope": "全部9项",
+        "rules": "F15",
+        "route": "需按方法学转换",
+        "comparison_use": "控制服务水平和使用强度差异",
+        "ccer_use": "核查每月使用时间并决定月减排量是否计入",
+        "clause": "2b;6.6.2;7",
+        "providers": [
+          "业主",
+          "运维方",
+          "使用者"
+        ],
+        "needed_by": "基准期开始前并持续记录",
+        "basis": "需形成逐月可核查记录",
+        "trigger": "core"
+      },
+      {
+        "id": "I10",
+        "label": "采暖度日数与供冷度日数",
+        "measure_scope": "全部9项",
+        "rules": "F22",
+        "route": "需按方法学转换",
+        "comparison_use": "表征气候条件并解释运行变化",
+        "ccer_use": "核查计入期与基准期气候差异是否超过20%",
+        "clause": "6.6.3;7",
+        "providers": [
+          "气象部门",
+          "核算方"
+        ],
+        "needed_by": "每个核算年度",
+        "basis": "需按方法学定义和官方数据重新计算",
+        "trigger": "core"
+      },
+      {
+        "id": "I11",
+        "label": "参考研究期与构件/设备寿命",
+        "measure_scope": "全部9项",
+        "rules": "F20",
+        "route": "需按方法学转换",
+        "comparison_use": "累计运行与替换碳并保持时间口径一致",
+        "ccer_use": "确定项目寿命并将计入期限制在最长10年内",
+        "clause": "5.2",
+        "providers": [
+          "业主",
+          "设计方",
+          "供应商"
+        ],
+        "needed_by": "方案比较时",
+        "basis": "生命周期参考期需转换为项目寿命和计入期",
+        "trigger": "core"
+      },
+      {
+        "id": "I12",
+        "label": "竣工验收日期与计入期起点",
+        "measure_scope": "全部9项",
+        "rules": "F05和F20",
+        "route": "需按方法学转换",
+        "comparison_use": "确定投入发生和运行阶段起点",
+        "ccer_use": "确定项目寿命及计入期的合法起点",
+        "clause": "5.2",
+        "providers": [
+          "业主",
+          "施工方",
+          "监理方"
+        ],
+        "needed_by": "竣工验收时",
+        "basis": "项目进度信息需转换为方法学时间节点",
+        "trigger": "core"
+      },
+      {
+        "id": "I13",
+        "label": "产品或设备物化碳",
+        "measure_scope": "全部9项",
+        "rules": "F01",
+        "route": "生命周期专用",
+        "comparison_use": "计算新增材料和设备的产品阶段排放",
+        "ccer_use": "不进入本方法学运行减排量公式",
+        "clause": "5.3;6.3-6.5",
+        "providers": [
+          "供应商",
+          "设计方"
+        ],
+        "needed_by": "采购定标前",
+        "basis": "属于生命周期净效果但不属于方法学选定排放源",
+        "trigger": "core"
+      },
+      {
+        "id": "I14",
+        "label": "供应运输排放",
+        "measure_scope": "全部9项",
+        "rules": "F06",
+        "route": "生命周期专用",
+        "comparison_use": "计算材料和设备运输碳",
+        "ccer_use": "上游加工和运输等化石能源泄漏按6.5忽略",
+        "clause": "6.5",
+        "providers": [
+          "供应商",
+          "物流方",
+          "施工方"
+        ],
+        "needed_by": "交货时",
+        "basis": "方法学明确不计该类上游泄漏",
+        "trigger": "core"
+      },
+      {
+        "id": "I15",
+        "label": "现场安装与施工排放",
+        "measure_scope": "全部9项",
+        "rules": "F04",
+        "route": "生命周期专用",
+        "comparison_use": "计算安装工序和施工设备排放",
+        "ccer_use": "不进入本方法学运行减排量公式",
+        "clause": "5.3;6.3-6.5",
+        "providers": [
+          "施工方",
+          "设备安装方"
+        ],
+        "needed_by": "施工期间",
+        "basis": "不属于方法学选定排放源",
+        "trigger": "core"
+      },
+      {
+        "id": "I16",
+        "label": "寿命内替换及其物化碳",
+        "measure_scope": "全部9项",
+        "rules": "F20",
+        "route": "生命周期专用",
+        "comparison_use": "计算参考研究期内的更换次数和替换排放",
+        "ccer_use": "不进入本方法学运行减排量公式",
+        "clause": "5.2;5.3;6.3-6.5",
+        "providers": [
+          "供应商",
+          "业主",
+          "运维方"
+        ],
+        "needed_by": "方案比较时",
+        "basis": "方法学用寿命限定计入期但不计替换物化碳",
+        "trigger": "core"
+      },
+      {
+        "id": "I18",
+        "label": "废弃物运输与处置排放",
+        "measure_scope": "措施3和5-9必需；措施1、2、4视工程方案",
+        "rules": "F08",
+        "route": "生命周期专用",
+        "comparison_use": "计算废弃物末端排放",
+        "ccer_use": "不进入本方法学运行减排量公式",
+        "clause": "5.3;6.3-6.5",
+        "providers": [
+          "施工方",
+          "运输方",
+          "处置方"
+        ],
+        "needed_by": "废物去向确定时",
+        "basis": "更换措施必然触发；增设措施仅在形成废物流时触发",
+        "trigger": "conditional_confirmed"
+      },
+      {
+        "id": "I20",
+        "label": "改造前建筑节能设计合规证明",
+        "measure_scope": "全部9项",
+        "rules": "F05和F19",
+        "route": "CCER新增证据",
+        "comparison_use": "通常作为建筑背景记录",
+        "ccer_use": "证明改造前符合GB 50189或GB 55015",
+        "clause": "2c",
+        "providers": [
+          "业主",
+          "设计档案管理方",
+          "审图机构"
+        ],
+        "needed_by": "项目申报决策前",
+        "basis": "规则不默认要求形成该项制度性证明",
+        "trigger": "core"
+      },
+      {
+        "id": "I21",
+        "label": "排除特定暖通系统的证明",
+        "measure_scope": "全部9项",
+        "rules": "F14",
+        "route": "CCER新增证据",
+        "comparison_use": "识别既有能源系统和交互",
+        "ccer_use": "证明不含方法学排除的系统类型",
+        "clause": "2e",
+        "providers": [
+          "设计方",
+          "运维方",
+          "业主"
+        ],
+        "needed_by": "项目申报决策前",
+        "basis": "规则识别系统但不自动形成准入排除证明",
+        "trigger": "core"
+      },
+      {
+        "id": "I22",
+        "label": "产权或授权证明",
+        "measure_scope": "全部9项",
+        "rules": "F05",
+        "route": "CCER新增证据",
+        "comparison_use": "标注数据和决策责任主体",
+        "ccer_use": "证明项目业主具备申报资格及相关系统权利",
+        "clause": "2h",
+        "providers": [
+          "产权方",
+          "项目业主"
+        ],
+        "needed_by": "项目申报前",
+        "basis": "属于制度资格证据而非碳核算数据",
+        "trigger": "core"
+      },
+      {
+        "id": "I23",
+        "label": "未纳入试点碳市场证明",
+        "measure_scope": "全部9项",
+        "rules": "F05",
+        "route": "CCER新增证据",
+        "comparison_use": "无对应的生命周期计算用途",
+        "ccer_use": "核查项目未被试点碳市场管理",
+        "clause": "2i",
+        "providers": [
+          "项目业主",
+          "地方主管部门"
+        ],
+        "needed_by": "项目申报前",
+        "basis": "属于防止制度重复覆盖的准入证据",
+        "trigger": "core"
+      },
+      {
+        "id": "I24",
+        "label": "法律法规标准及产业政策合规材料",
+        "measure_scope": "全部9项",
+        "rules": "F05",
+        "route": "CCER新增证据",
+        "comparison_use": "可作为项目约束背景",
+        "ccer_use": "证明项目符合相关法律法规标准和政策",
+        "clause": "2j",
+        "providers": [
+          "项目业主",
+          "设计方",
+          "审批或验收机构"
+        ],
+        "needed_by": "项目申报前",
+        "basis": "需形成面向申报的证明链",
+        "trigger": "core"
+      },
+      {
+        "id": "I25",
+        "label": "计量装置配置与有效检定/校准记录",
+        "measure_scope": "全部9项",
+        "rules": "F21",
+        "route": "CCER新增证据",
+        "comparison_use": "为运行数据提供来源说明",
+        "ccer_use": "证明仪表满足连续监测和质量要求",
+        "clause": "2f;7;附录B",
+        "providers": [
+          "业主",
+          "运维方",
+          "计量检定机构"
+        ],
+        "needed_by": "基准期开始前",
+        "basis": "方法学规定了具体仪表与检定证据",
+        "trigger": "core"
+      },
+      {
+        "id": "I26",
+        "label": "全国碳市场管理平台联网及试运行证明",
+        "measure_scope": "全部9项",
+        "rules": "F21",
+        "route": "CCER新增证据",
+        "comparison_use": "生命周期比较通常不要求",
+        "ccer_use": "满足基准期和计入期数据联网条件",
+        "clause": "2g;5.2;7",
+        "providers": [
+          "业主",
+          "运维方",
+          "平台技术服务方"
+        ],
+        "needed_by": "基准期开始前",
+        "basis": "错过该时点后无法追溯补建合格基准期",
+        "trigger": "core"
+      },
+      {
+        "id": "I27",
+        "label": "监测计划、数据存储及质量保证体系",
+        "measure_scope": "全部9项",
+        "rules": "F21",
+        "route": "CCER新增证据",
+        "comparison_use": "支持数据追溯和版本管理",
+        "ccer_use": "满足监测、记录、交叉核对和质量控制要求",
+        "clause": "7;附录B",
+        "providers": [
+          "业主",
+          "运维方",
+          "核算机构"
+        ],
+        "needed_by": "基准期开始前",
+        "basis": "方法学要求正式监测体系和责任记录",
+        "trigger": "core"
+      },
+      {
+        "id": "I28",
+        "label": "工程设计、设备铭牌、采购与竣工验收证明",
+        "measure_scope": "全部9项",
+        "rules": "F03或F12和F05",
+        "route": "CCER新增证据",
+        "comparison_use": "为方案参数和工程量提供来源",
+        "ccer_use": "证明措施、比例、性能及实施完成情况",
+        "clause": "2d;5.2;7;附录A",
+        "providers": [
+          "设计方",
+          "供应商",
+          "施工方",
+          "监理方",
+          "业主"
+        ],
+        "needed_by": "采购前建立并在验收时闭合",
+        "basis": "相同参数需转化为可审定核查的证据链",
+        "trigger": "core"
+      }
+    ],
+    "core_count": 25,
+    "conditional_count": 1,
+    "route_counts": {
+      "可直接沿用": 3,
+      "需按方法学转换": 9,
+      "生命周期专用": 4,
+      "CCER新增证据": 9
+    }
+  },
+  "summary": {
+    "screened": 23,
+    "applicable": 14,
+    "pending": 0,
+    "data_items": 49,
+    "missing": 1
+  }
+}

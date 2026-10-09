@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="建筑减碳措施的条件化核算规则与信息准备">
+  <title>Carbon Evidence Pathway · 建筑减碳信息准备</title>
+  <link rel="stylesheet" href="styles-codex.css">
+  <script src="vendor/lucide-codex.js" defer></script>
+  <script src="app-codex.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><div><span class="product-name">Carbon Evidence Pathway</span><h1>建筑减碳信息准备</h1></div><span id="version">加载中</span></header>
+  <nav aria-label="任务步骤"><a href="#task">比较任务</a><a href="#factors">规则适用性</a><a href="#inventory">信息盘点</a><a href="#ccer">CCER准备</a><a href="#report">判定结果</a></nav>
+  <main>
+    <section id="task"><div class="heading"><h2>01 比较任务与共同条件</h2><div class="actions"><button id="preset" type="button"><i data-lucide="folder-open" aria-hidden="true"></i>载入办公案例</button><button id="reset" type="button"><i data-lucide="plus" aria-hidden="true"></i>新建任务</button></div></div>
+      <div class="form-grid">
+        <label>任务名称<input id="name" autocomplete="off"></label><label>地点<input id="location"></label><label>建筑用途<input id="building_type"></label>
+        <label class="wide">比较措施<input id="intervention"></label><label>参考研究期<input id="reference_period" placeholder="年数及起点"></label>
+        <label class="wide">建筑服务要求<input id="functional_service"></label><label>气候条件<input id="climate_context"></label>
+        <label class="wide">系统边界<input id="system_boundary"></label><label>供能条件<input id="energy_context"></label>
+        <label class="wide">计算方法与参数口径<input id="calculation_method"></label>
+      </div>
+      <div id="comparison-checks" class="check-grid"></div>
+    </section>
+    <section id="factors"><div class="heading"><h2>02 规则适用性</h2><div class="actions"><label class="search">因素检索<input id="factor-search" type="search" placeholder="名称或编号"></label></div></div>
+      <div id="factor-groups"></div>
+      <div class="action-line"><button class="primary" id="generate" type="button"><i data-lucide="list-checks" aria-hidden="true"></i>生成信息清单</button><span id="message" role="status" aria-live="polite"></span></div>
+    </section>
+    <section id="inventory"><div class="heading"><h2>03 数据盘点与候选提供方</h2><label>信息范围<select id="data-filter"><option value="all">全部</option><option value="gaps">缺失与待核实</option></select></label></div>
+      <div id="data-requests"><p class="empty">尚未形成信息清单</p></div>
+    </section>
+    <section id="ccer"><div class="heading"><h2>04 CCER信息准备</h2><label>用途<select id="methodology"><option value="none">仅生命周期比较</option><option value="CCER-06-001-V01">CCER—06—001—V01</option></select></label></div>
+      <div id="method-panel" hidden>
+        <div class="form-grid"><label>措施匹配<select id="measure-scope"><option value="unconfirmed">待核实</option><option value="appendix_a">包含附录A措施</option><option value="outside_appendix_a">未列入附录A</option></select></label></div>
+        <fieldset id="measure-list"><legend>附录A技术措施</legend></fieldset>
+        <div class="check-grid" id="activity-checks"></div>
+        <h3>适用条件与证据</h3><div id="method-checks" class="check-grid"></div>
+      </div>
+    </section>
+    <div class="action-line final-action"><button class="primary" id="evaluate" type="button"><i data-lucide="refresh-cw" aria-hidden="true"></i>更新比较状态</button><span id="dirty" role="status"></span></div>
+    <section id="report" hidden><div class="heading"><h2>05 判定结果</h2><div class="actions"><button id="export-json" type="button"><i data-lucide="download" aria-hidden="true"></i>导出JSON</button><button id="export-csv" type="button"><i data-lucide="table" aria-hidden="true"></i>导出CSV</button><button id="print" type="button" title="打印报告"><i data-lucide="printer" aria-hidden="true"></i>打印报告</button></div></div>
+      <div class="statuses"><article id="comparison-status"></article><article id="application-status"></article></div>
+      <div class="metrics" id="metrics"></div>
+      <div class="result-columns"><div><h3>联合碳结果</h3><div id="joint-results"></div></div><div><h3>规则比较条件</h3><div id="rule-conditions"></div></div></div>
+      <h3>CCER四类信息路径</h3><div id="routes"></div>
+      <details><summary>规则详情</summary><div id="traces"></div></details>
+    </section>
+    <section id="references"><details><summary>标准核算类别与规则对应</summary><div id="standard-table"></div></details></section>
+  </main>
+  <footer><span>23条规则 · 项目资料在本地处理</span><span id="rules-hash"></span></footer>
+</body>
+</html>
