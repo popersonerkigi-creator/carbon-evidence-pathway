@@ -13,6 +13,7 @@
 - [ ] 确认英文项目名称及中文/英文界面发布范围。
 - [ ] 补充正式论文标题、作者及DOI。
 - [x] 在popersonerkigi-creator账号下创建公开仓库：`carbon-evidence-pathway`。
-- [ ] 将测试通过的版本推送到仓库；需要长期引用时归档到数据仓库。
+- [x] 将测试通过的版本推送到仓库，GitHub Actions 自动测试通过。
+- [ ] 需要长期引用时，将确定版本归档并记录归档DOI。
 
 仓库地址：https://github.com/popersonerkigi-creator/carbon-evidence-pathway

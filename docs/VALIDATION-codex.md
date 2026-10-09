@@ -15,3 +15,5 @@
 上述测试验证软件执行和发布范围，不是对研究结论的独立科学复核。工具按用户录入的适用性与资料状态生成要求，不自动审核证明材料，不计算LCA或CCER减排量。
 
 正式论文引用可在作者定稿后补齐。项目仓库：https://github.com/popersonerkigi-creator/carbon-evidence-pathway
+
+GitHub Actions 的 Rule engine tests 工作流在首次推送后通过，包含33项自动化测试。运行记录：https://github.com/popersonerkigi-creator/carbon-evidence-pathway/actions/runs/37871409225
