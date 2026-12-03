@@ -12,9 +12,9 @@ from engine import RuleEngine
 class WallInsulationDemoTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        example = ROOT / 'examples' / 'wall-insulation-codex'
-        cls.input = json.loads((example / 'input-codex.json').read_text(encoding='utf-8'))
-        build = runpy.run_path(str(example / 'replay-codex.py'))['build_scenarios']
+        example = ROOT / 'examples' / 'wall-insulation'
+        cls.input = json.loads((example / 'input.json').read_text(encoding='utf-8'))
+        build = runpy.run_path(str(example / 'replay.py'))['build_scenarios']
         cls.reports = build(RuleEngine(), cls.input)
 
     def test_rule_and_information_counts(self):

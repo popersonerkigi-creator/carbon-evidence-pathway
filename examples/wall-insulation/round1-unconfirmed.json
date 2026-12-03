@@ -1,5 +1,5 @@
 {
-  "engine_version": "1.0.0-rc1",
+  "engine_version": "1.1.0",
   "input": {
     "factors": [
       {
@@ -150,13 +150,13 @@
     }
   },
   "data_hashes": {
-    "ccer-information-codex.json": "10a5c2b9f282e0d8f6aad4a93f9b952ebc316ab0de81597b81cd8b8c28b26b4b",
-    "ccer-measures-codex.json": "9309493e35a7c6ad670f13b571bcaedfc3995ec74fd15baeab7056dbcfb5ecbe",
-    "data-provenance-codex.json": "85cde534fd3ec0bd45bf897b537717f8dee0e46462e9d9e0e18ed5ceba60652e",
-    "method-checks-codex.json": "ef0661df6a4008e540e0d68fa4d1810ddd455de37cc301293bbf31f93186ba85",
-    "presets-codex.json": "9bf07370aa582ba67c0990e7b8e9a34f1522a2ea4c974f8321d6ead49197ede2",
-    "rules-current-codex.json": "bca6a041dfc85770abd0fc29f42820a8da968d3d2af5f13b559ec71431c72d37",
-    "standard-coverage-codex.json": "1abb79cffb682e57359bec31ce5957df30fa770231815ee9837103f2bd05d73f"
+    "ccer-information.json": "b349589796e31dc738a36a92fa74f0a7d8835501ba724a00aa5b61d5e62e48a1",
+    "ccer-measures.json": "c2d29e3c99f6c15dc137a8f48885bea18a4836a50e5b488a6f47e0faf1c2a3b1",
+    "data-provenance.json": "a664b86b651b9b6d6d88d7d4fcda03ecb108e8d50e83bb8e25626914108d4a61",
+    "method-checks.json": "ac09e1a610f0ae05fa0401e1899319d59ea34061d592f40c73d08914e8881fd9",
+    "presets.json": "bdd5004f9e7e299f04393d184cba2b334032a2244a905329e72bcf1804f7e530",
+    "rules-current.json": "29d4bee1e95b7398e8b3452654b9775dc0a51aa62205145ebea9a4ec21ce1457",
+    "standard-coverage.json": "7ab9681c52646735eebee3cbf2e7a592a9c9a6a5f97ff8bba6f34430f48305ca"
   },
   "comparison": {
     "status": "additional_information_required",

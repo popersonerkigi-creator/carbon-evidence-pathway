@@ -28,11 +28,11 @@ def build_scenarios(engine, final_input):
 
 
 def main():
-    final_input = json.loads((EXAMPLE / 'input-codex.json').read_text(encoding='utf-8'))
+    final_input = json.loads((EXAMPLE / 'input.json').read_text(encoding='utf-8'))
     reports = build_scenarios(RuleEngine(), final_input)
     for name, report in reports.items():
-        (EXAMPLE / (name + '-codex.json')).write_text(
-            json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        (EXAMPLE / (name + '.json')).write_text(
+            json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
         print(f"{name}: missing={report['summary']['missing']}, "
               f"comparison={report['comparison']['status']}, "
               f"CCER={report['application']['status']}")

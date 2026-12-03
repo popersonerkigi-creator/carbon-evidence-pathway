@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import mimetypes
+import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
@@ -69,9 +70,12 @@ def main():
     parser = argparse.ArgumentParser(description='Building-carbon rule and evidence preparation tool')
     parser.add_argument('--host', default='127.0.0.1')
     parser.add_argument('--port', default=8765, type=int)
+    parser.add_argument('--open-browser', action='store_true', help='Open the local interface after the server starts.')
     args = parser.parse_args()
     server = ThreadingHTTPServer((args.host, args.port), ApplicationHandler)
     print(f'Carbon Evidence Pathway: http://{args.host}:{args.port}', flush=True)
+    if args.open_browser:
+        webbrowser.open(f'http://127.0.0.1:{server.server_port}')
     try:
         server.serve_forever()
     except KeyboardInterrupt:

@@ -29,7 +29,7 @@ class ApiTests(unittest.TestCase):
         with self.get('/api/health') as r:self.assertEqual(json.load(r)['status'],'ok')
         with self.get('/api/metadata') as r:self.assertEqual(len(json.load(r)['information_types']),29)
     def test_static_files(self):
-        for path in ['/','/app-codex.js','/styles-codex.css']:
+        for path in ['/','/app.js','/styles.css']:
             with self.get(path) as r:self.assertEqual(r.status,200)
     def test_post_office(self):
         with self.post(json.dumps(ENGINE.presets[0]).encode()) as r:

@@ -5,7 +5,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-VERSION = '1.0.0-rc1'
+VERSION = '1.1.0'
 FACTOR_STATES = {'applicable', 'not_applicable', 'unconfirmed'}
 CHECK_STATES = {'yes', 'no', 'unconfirmed'}
 DATA_STATES = {'available', 'missing', 'unconfirmed'}
@@ -29,13 +29,13 @@ class RuleEngine:
         self.data_dir = Path(data_dir or Path(__file__).with_name('data'))
         def read(name):
             return json.loads((self.data_dir / name).read_text(encoding='utf-8'))
-        self.rules = read('rules-current-codex.json')
-        self.standards = read('standard-coverage-codex.json')
-        self.information = read('ccer-information-codex.json')
-        self.measures = read('ccer-measures-codex.json')
-        self.config = read('method-checks-codex.json')
-        self.presets = read('presets-codex.json')
-        self.provenance = read('data-provenance-codex.json')
+        self.rules = read('rules-current.json')
+        self.standards = read('standard-coverage.json')
+        self.information = read('ccer-information.json')
+        self.measures = read('ccer-measures.json')
+        self.config = read('method-checks.json')
+        self.presets = read('presets.json')
+        self.provenance = read('data-provenance.json')
         self.rule_by_code = {r['code']: r for r in self.rules}
         self.data_ids = {d['id'] for r in self.rules for d in r['requirements']}
         if len(self.rules) != 23 or len(self.rule_by_code) != 23:

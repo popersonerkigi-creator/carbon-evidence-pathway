@@ -30,7 +30,7 @@ class EngineTests(unittest.TestCase):
         m=self.engine.metadata()
         self.assertEqual((len(m['factors']),len(m['standard_coverage']),len(m['information_types']),len(m['measures'])),(23,15,29,9))
         self.assertTrue(all('source_notes' not in r for r in m['factors']))
-        self.assertEqual(len(m['data_hashes']['rules-current-codex.json']),64)
+        self.assertEqual(len(m['data_hashes']['rules-current.json']),64)
         self.assertEqual(sum(r['basis']=='概括性内容覆盖' for r in m['standard_coverage']),3)
 
     def test_missing_default(self):

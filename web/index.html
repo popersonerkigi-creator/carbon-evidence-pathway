@@ -5,13 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="建筑减碳措施的条件化核算规则与信息准备">
   <title>Carbon Evidence Pathway · 建筑减碳信息准备</title>
-  <link rel="stylesheet" href="styles-codex.css">
-  <script src="vendor/lucide-codex.js" defer></script>
-  <script src="app-codex.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/lucide.js" defer></script>
+  <script src="language.js" defer></script>
+  <script src="ranking.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <header class="topbar"><div><span class="product-name">Carbon Evidence Pathway</span><h1>建筑减碳信息准备</h1></div><span id="version">加载中</span></header>
-  <nav aria-label="任务步骤"><a href="#task">比较任务</a><a href="#factors">规则适用性</a><a href="#inventory">信息盘点</a><a href="#ccer">CCER准备</a><a href="#report">判定结果</a></nav>
+  <header class="topbar"><div><span class="product-name">Carbon Evidence Pathway</span><h1>建筑减碳信息准备</h1></div><div class="toolbar"><span id="version">加载中</span><div class="language-switch" role="group" aria-label="语言"><button type="button" data-language="zh" lang="zh-CN">中文</button><button type="button" data-language="en" lang="en">English</button></div></div></header>
+  <nav aria-label="任务步骤"><a href="#task">比较任务</a><a href="#factors">规则适用性</a><a href="#inventory">信息盘点</a><a href="#ccer">CCER准备</a><a href="#report">判定结果</a><a href="#case-thresholds" id="case-link">案例参考</a></nav>
   <main>
     <section id="task"><div class="heading"><h2>01 比较任务与共同条件</h2><div class="actions"><button id="preset" type="button"><i data-lucide="folder-open" aria-hidden="true"></i>载入办公案例</button><button id="reset" type="button"><i data-lucide="plus" aria-hidden="true"></i>新建任务</button></div></div>
       <div class="form-grid">
@@ -24,13 +26,13 @@
       <div id="comparison-checks" class="check-grid"></div>
     </section>
     <section id="factors"><div class="heading"><h2>02 规则适用性</h2><div class="actions"><label class="search">因素检索<input id="factor-search" type="search" placeholder="名称或编号"></label></div></div>
-      <div id="factor-groups"></div>
+      <p class="section-note">若措施改变了该因素，或需要该因素核对共同比较条件，则标记为适用。</p><div id="factor-groups"></div>
       <div class="action-line"><button class="primary" id="generate" type="button"><i data-lucide="list-checks" aria-hidden="true"></i>生成信息清单</button><span id="message" role="status" aria-live="polite"></span></div>
     </section>
     <section id="inventory"><div class="heading"><h2>03 数据盘点与候选提供方</h2><label>信息范围<select id="data-filter"><option value="all">全部</option><option value="gaps">缺失与待核实</option></select></label></div>
-      <div id="data-requests"><p class="empty">尚未形成信息清单</p></div>
+      <p class="section-note">合并记录前请核对边界与期间。仅能支撑情景估算的假设应注明适用条件，仍需现场资料的项目保留为待核实。</p><div id="data-requests"><p class="empty">尚未形成信息清单</p></div>
     </section>
-    <section id="ccer"><div class="heading"><h2>04 CCER信息准备</h2><label>用途<select id="methodology"><option value="none">仅生命周期比较</option><option value="CCER-06-001-V01">CCER—06—001—V01</option></select></label></div>
+    <section id="ccer"><div class="heading"><h2>04 CCER信息准备</h2><label>用途<select id="methodology"><option value="none">仅生命周期比较</option><option value="CCER-06-001-V01">CCER-06-001-V01</option></select></label></div>
       <div id="method-panel" hidden>
         <div class="form-grid"><label>措施匹配<select id="measure-scope"><option value="unconfirmed">待核实</option><option value="appendix_a">包含附录A措施</option><option value="outside_appendix_a">未列入附录A</option></select></label></div>
         <fieldset id="measure-list"><legend>附录A技术措施</legend></fieldset>
@@ -46,7 +48,15 @@
       <h3>CCER四类信息路径</h3><div id="routes"></div>
       <details><summary>规则详情</summary><div id="traces"></div></details>
     </section>
-    <section id="references"><details><summary>标准核算类别与规则对应</summary><div id="standard-table"></div></details></section>
+    <section id="references"><details><summary>标准核算类别与规则对应</summary><div id="standard-table"></div></details><details id="case-thresholds"><summary>案例中的排序反转条件</summary><p>其余条件固定时，参数跨过临界值，两项方案的净减碳量排序反转。</p><div class="table-wrap"><table class="standard-table"><thead><tr><th scope="col">场景</th><th scope="col">核实参数</th><th scope="col">临界值</th><th scope="col">低于临界值时优先</th><th scope="col">高于临界值时优先</th></tr></thead><tbody><tr><td>办公改造（15年）</td><td>水泵节电率</td><td>35.3%</td><td>LED替换</td><td>水泵改造</td></tr><tr><td>医院前期设计</td><td>热泵季节性能系数</td><td>4.13</td><td>光伏</td><td>热泵</td></tr><tr><td>医院提前换机</td><td>热泵季节性能系数</td><td>4.16</td><td>光伏</td><td>热泵</td></tr><tr><td>医院运维优化</td><td>可调负荷节能率</td><td>4.91%</td><td>照明升级</td><td>控制调整</td></tr></tbody></table></div><p class="section-note">办公场景假定照明更新后水泵用电量不变。医院研究期为20年，热泵与光伏的比较采用85%的光伏自用率。表中为论文单因素分析得到的近似临界值。</p>
+      <form id="range-check" class="range-check">
+        <h3>按案例条件检查参数范围</h3>
+        <div class="range-fields"><label>决策场景<select id="range-case"></select></label>
+        <label>参数下限<input id="low-value" type="number" step="any" required></label>
+        <label>参数上限<input id="high-value" type="number" step="any" required></label>
+        <button class="primary" type="submit">检查取值范围</button></div>
+        <p id="range-answer" role="status" aria-live="polite"></p>
+      </form></details></section>
   </main>
   <footer><span>23条规则 · 项目资料在本地处理</span><span id="rules-hash"></span></footer>
 </body>

@@ -25,7 +25,7 @@
     {
       "id": "none",
       "title": "Life-cycle comparison only",
-      "version": "Manuscript rules 2026-10-07",
+      "version": "Manuscript rules 2026-12-03",
       "scope": "Generates comparison requirements without checking a crediting methodology.",
       "checks": []
     },

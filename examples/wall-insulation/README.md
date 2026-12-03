@@ -21,15 +21,15 @@
 
 ## 文件与复算
 
-- `input-codex.json`：第三轮模拟输入，各资料来源明确标注“纯模拟，非真实证据”。
-- `round1-unconfirmed-codex.json`、`round2-product-gap-codex.json`、`round3-complete-codex.json`、`boundary-conflict-codex.json`：四种场景的完整结果。
-- `result-codex.png`：浏览器实际录入后的第三轮截图。
-- `replay-codex.py`：从同一输入构造四种场景，调用项目规则引擎并重新生成结果文件。
+- `input.json`：第三轮模拟输入，各资料来源明确标注“纯模拟，非真实证据”。
+- `round1-unconfirmed.json`、`round2-product-gap.json`、`round3-complete.json`、`boundary-conflict.json`：四种场景的完整结果。
+- `result.png`：浏览器实际录入后的第三轮截图。
+- `replay.py`：从同一输入构造四种场景，调用项目规则引擎并重新生成结果文件。
 
 在仓库根目录运行：
 
 ```bash
-python examples/wall-insulation-codex/replay-codex.py
+python examples/wall-insulation/replay.py
 python -m unittest discover -s tests -v
 ```
 
@@ -37,4 +37,4 @@ python -m unittest discover -s tests -v
 
 网页目前没有JSON导入功能；使用者可参照本示例逐项录入。不要把该案例添加到论文真实项目样本中。
 
-![模拟案例第三轮结果](result-codex.png)
+![模拟案例第三轮结果](result.png)
