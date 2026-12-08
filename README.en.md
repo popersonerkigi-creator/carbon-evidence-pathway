@@ -3,8 +3,8 @@
 [中文](README.md)
 
 **Conditional carbon accounting rules and data governance from building decarbonization appraisal to credit verification**  
-从建筑减碳方案比选到碳信用核证的条件化核算规则与数据治理框架  
-Manuscript version of 2026-12-03.
+从建筑减碳方案比选到碳信用核证的条件化核算规则与数据治理  
+Manuscript version of 2026-12-04.
 
 A local research tool for task-conditioned building-carbon accounting requirements and evidence preparation. The current release contains 23 conditional accounting rules, 15 standard-reference content categories, and 29 distinct information types associated with nine measures in CCER-06-001-V01.
 
@@ -31,6 +31,8 @@ Open `http://127.0.0.1:8765`. Use the language switch for Chinese or English. CS
 Define the comparison task and common conditions, record applicability for all 23 rules, generate the data inventory, record each item's availability and source, and update the comparison state. Optional CCER preparation produces a deduplicated, measure-conditioned plan with four routes: **Direct reuse**, **Methodology-aligned conversion**, **LCA-only retention**, and **New verification evidence**.
 
 The executable credit-preparation workflow covers China’s CCER-06-001-V01. The manuscript discusses the other crediting programmes. Conversion means generating requests for boundary, period, parameter, formula or evidence changes. It does not automatically recalculate LCA results as creditable CCER reductions. Applicability and evidence states are entered by the user; the tool does not verify documents or confer certification.
+
+For Annex A measures 7–9, the base list has 27 items before other activity-specific additions. Item 28 (I29) applies when the project installs a chiller (heat pump) or a multi-split air-conditioning (heat-pump) unit that uses a hydrofluorocarbon (HFC) refrigerant. The current tool lists I29 whenever any of measures 7–9 is selected. Check the equipment type and refrigerant against the project inventory before including leakage emissions under [Section 6.4, Equation (6)](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202512/W020251223502007241623.pdf).
 
 The office preset reproduces the initial 12 applicable, nine not applicable and two unconfirmed factors. Its data fields remain unconfirmed; further project information is supplied by the user. The reference table presents the office and hospital ranking thresholds and the preferred option on either side. The paper derived them by sensitivity analysis under the stated conditions. Enter the lower and upper bounds of a parameter to see which option leads or whether the interval spans a threshold. New projects require their own calculations.
 
